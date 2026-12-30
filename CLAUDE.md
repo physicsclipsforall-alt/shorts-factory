@@ -42,3 +42,4 @@ The daily run only makes and sends the picture; it never touches Printify or Ets
 - Saved on `clips` now: island-twice, cruise-overboard (both have scripts in stories.json).
 - Don't use `canal-dog`: the Wikimedia copy has another channel's "Police Activity" logo burned in. Check every police clip for that logo before using it; never crop or cover it.
 - VideoDB was tested Dec 30: it can bring in a public link, but the free plan has 1 upload left, no MP4 downloads and a VideoDB logo on edits. Not part of the daily run.
+- `tools/twist-shorts/wikimedia-list.json`: 10 more public-domain Wikimedia clips Graham is downloading to Drive (Dec 30). Match by file name. The lead is only the uploader's description: confirm the story before writing.
