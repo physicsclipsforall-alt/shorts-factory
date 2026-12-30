@@ -34,7 +34,9 @@ def setup():
 def fetch(s,d):
     p=d+'/clip.webm'
     if not os.path.exists(p):
-        r=subprocess.run(['curl','-fsSL','-A','TwistShorts/1.0 (personal video project)','-o',p+'.part',s['clip_url']])
+        saved='https://raw.githubusercontent.com/physicsclipsforall-alt/shorts-factory/clips/'+s['slug']+'.webm'  # saved public-domain copy first
+        r=subprocess.run(['curl','-fsSL','-o',p+'.part',saved])
+        if r.returncode: r=subprocess.run(['curl','-fsSL','-A','ShortsFactory/1.0 (https://github.com/physicsclipsforall-alt/shorts-factory)','-o',p+'.part',s['clip_url']])
         if r.returncode: sys.exit('DOWNLOAD FAILED. Is the host in allowed domains (upload.wikimedia.org)? Otherwise ask the user to attach the clip and save it as '+p)
         os.rename(p+'.part',p)
     print(subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_name,width,height:format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout)

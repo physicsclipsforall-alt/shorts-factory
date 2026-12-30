@@ -33,4 +33,7 @@ Make a Printify draft and show Graham the picture. Never publish to Etsy until h
 - Upload path works: raw GitHub link to Zapier to YouTube (physics test, private).
 - Chess upload was refused with YouTube's daily upload limit. Retry `chess-queen-bait-board.mp4` after 24 hours; do not retry in a loop.
 - Ready on `videos`: chess-queen-bait-board, physics-drop-vs-shoot, physics-fastest-path, physics-loop-height.
-- Coast Guard has nothing ready: needs footage sites allowed.
+- Footage sites are allowed. Mixkit files download fine from `https://assets.mixkit.co/videos/ID/ID-1080.mp4` (ID = number at the end of the page link). Its web pages can answer 429, so check the license with WebFetch instead.
+- Wikimedia answered 429 (shared address) on Dec 30, even after its 10-minute wait. Try it once per run; if it says 429, stop and move on. Don't try to get around the limit.
+- Coast Guard clips are looked for first on the `clips` branch as `<slug>.webm` (public-domain or CC BY clips only, never Mixkit). `fetch` checks there by itself. If a clip is there, use that story.
+- DVIDS needs a login to download, so don't pull files from it.
