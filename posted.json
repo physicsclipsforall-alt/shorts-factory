@@ -39,5 +39,33 @@
   "story": "falling-apple (private test, awaiting approval)",
   "title": "Where do you aim? Most people get this wrong",
   "video_id": "oCgyXhpvCOA"
+ },
+ {
+  "channel": "@physicsclipsforall",
+  "story": "fastest-path",
+  "title": "Which path is fastest? Most people pick wrong",
+  "video_id": "L7SqXv8tsmY",
+  "date": "2026-12-30",
+  "privacy": "private",
+  "sources": [
+   "https://mathshistory.st-andrews.ac.uk/HistTopics/Brachistochrone.html",
+   "https://en.wikipedia.org/wiki/Cycloid"
+  ]
+ },
+ {
+  "channel": "@coastguardsaves",
+  "story": "dog-300ft-cliff",
+  "title": "He fell 300 feet. Wait till you see who it is",
+  "video_id": "J7JPMruUH_w",
+  "date": "2026-12-30",
+  "privacy": "private",
+  "sources": [
+   "https://spokesman.com/stories/2024/jan/03/golden-retriever-tumbles-off-cliff-near-cannon-bea",
+   "https://www.kptv.com/2024/01/02/coast-guard-rescues-dog-that-fell-off-cliff-ecola-state-park/?outputType=amp",
+   "https://ca.news.yahoo.com/coast-guard-saves-stranded-dog-190559593.html",
+   "https://www.mahoningmatters.com/news/nation-world/article283738803.html",
+   "https://militarytimes.com/news/your-military/2023/06/16/ruff-rescue-dog-saved-by-coast-guard-after-300-foot-tumble-from-cliff",
+   "https://www.cbsnews.com/news/german-shepherd-rescued-fell-off-cliff-video-ecola-state-park-oregon-coast-guard"
+  ]
  }
 ]
