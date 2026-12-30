@@ -129,7 +129,7 @@ Follow prompts/puzzle.md. One new animal-doing-a-human-chore painting a day, set
 
 # POST EVERY VIDEO
 - Title: under 60 characters before hashtags, creates curiosity, true, one emoji at most. Then 2 or 3 hashtags (#chess #shorts, #physics #shorts, #coastguard #rescue #shorts).
-- Description: one or two sentences that make people want to comment, plus any video credit.
+- Description: one or two sentences that make people want to comment, plus any video credit. For Coast Guard videos also add: "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
 - Push the MP4 to the `videos` branch and check that its raw link opens.
 - Upload with Zapier's YouTube Upload Video. Before each upload, look up the handle behind the connection and make sure it is the right channel.
 - Not made for kids. Privacy: check the "Public posting" line in CLAUDE.md. Upload as private unless that channel is listed there as approved.

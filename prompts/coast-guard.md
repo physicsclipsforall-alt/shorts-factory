@@ -46,7 +46,7 @@ SETUP
 
 7. POST
 - Title: under 60 characters, creates curiosity, true, one emoji at most, plus #coastguard #rescue #shorts.
-- Description: one or two sentences, then the video credit (for example "Video: U.S. Coast Guard").
+- Description: one or two sentences, then the video credit (for example "Video: U.S. Coast Guard"). For Coast Guard videos also add: "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
 - Push the MP4 to the videos branch, then upload it with Zapier to the YouTube connection whose handle is @coastguardsaves. Check the handle first. Not made for kids.
 - Upload as PRIVATE until I say Coast Guard can go public.
 - Log it in posted.json with the sources and push.
