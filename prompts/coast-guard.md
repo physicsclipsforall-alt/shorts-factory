@@ -13,6 +13,7 @@ SETUP
 - Skip stories where someone died, or where a child or a victim can be identified.
 
 2. GET THE FOOTAGE
+- Look in this order: the clips branch, then my Drive folder with tools/twist-shorts/scripts/drive_clip.py, then Wikimedia Commons.
 - Download the real video yourself from Wikimedia Commons. It must be marked public domain, CC0 or CC BY. Check the license on its page.
 - Never use news broadcasts, other creators' videos or clips with a watermark.
 - Look at a contact sheet of the whole clip and pick the most dramatic moments. The narration must match what is on screen. Only say something happens in the video if you can see it.
