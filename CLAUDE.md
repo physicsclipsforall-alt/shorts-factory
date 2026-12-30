@@ -14,7 +14,7 @@ Post as **private** until Graham has approved public posting for that channel.
 ## Tools
 - Physics: `tools/physics-shorts/scripts/physics_short.py` (simulated; no clips needed). Format: guess, wait, payoff. Objects must look clearly different.
 - Chess: `tools/chess-shorts` (animated, no clips) and `tools/chess-cinema/scripts/board.py` (live board on top, real clips and 3D below; the preferred look). Moves must pass python-chess.
-- Coast Guard: `tools/twist-shorts/scripts/make_short.py` with `stories.json` (needs commons.wikimedia.org and upload.wikimedia.org).
+- Coast Guard (full instructions: `prompts/coast-guard.md`): `tools/twist-shorts/scripts/make_short.py` with `stories.json` (needs commons.wikimedia.org and upload.wikimedia.org).
 
 ## Rules
 - Real rescues and real games: confirm facts on the web first and leave out anything unconfirmed. Actors are never presented as real players.
