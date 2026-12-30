@@ -15,9 +15,9 @@ Public posting approved for: none yet. (Add a channel here only when Graham says
 
 Full daily instructions: `prompts/daily.md` (single channel: `prompts/physics.md`, `prompts/chess.md`, `prompts/coast-guard.md`).
 
-## Daily puzzle (Etsy shop OddPiecePuzzles)
-Daily picture: `prompts/puzzle.md`. Making it a product (Graham runs this himself): `prompts/puzzle-make.md`. Log: `puzzles.json`. Print file tool: `tools/puzzle/print_ready.py`.
-The daily run only makes and sends the picture; it never touches Printify or Etsy. Never commit puzzle art here: this repo is public.
+## Puzzles (Etsy shop OddPiecePuzzles): NOT part of the daily run
+Graham took the puzzle picture out of the daily run on Dec 30, 2026. Make one only when he asks. Picture steps: `prompts/puzzle.md`. Making it a product (Graham runs this himself): `prompts/puzzle-make.md`. Log: `puzzles.json`. Print file tool: `tools/puzzle/print_ready.py`.
+Making a picture never touches Printify or Etsy. Never commit puzzle art here: this repo is public.
 
 ## Tools
 - Physics: `tools/physics-shorts/scripts/physics_short.py` (simulated; no clips needed). Format: guess, wait, payoff. Objects must look clearly different.
