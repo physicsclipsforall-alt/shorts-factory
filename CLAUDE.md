@@ -20,3 +20,9 @@ Post as **private** until Graham has approved public posting for that channel.
 - Real rescues and real games: confirm facts on the web first and leave out anything unconfirmed. Actors are never presented as real players.
 - Footage: public domain, CC0, CC BY with credit, or Mixkit "Free License" only. Never commit raw stock clips here.
 - One effect at most, real CC0 music kept low, a twist, and an ending question. Vary the format so videos are not near-copies.
+
+## Status (Dec 30, 2026)
+- Upload path works: raw GitHub link to Zapier to YouTube (physics test, private).
+- Chess upload was refused with YouTube's daily upload limit. Retry `chess-queen-bait-board.mp4` after 24 hours; do not retry in a loop.
+- Ready on `videos`: chess-queen-bait-board, physics-drop-vs-shoot, physics-fastest-path, physics-loop-height.
+- Coast Guard has nothing ready: needs footage sites allowed.

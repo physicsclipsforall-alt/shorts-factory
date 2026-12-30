@@ -1,9 +1,43 @@
 [
- {"channel":"@physicsclipsforall","story":"rolling-race","video_id":"nCp56fGhqxY"},
- {"channel":"@physicsclipsforall","story":"unknown: 'What will happen?'","video_id":"6A_sEXV5OgA"},
- {"channel":"@chessclipsforall","story":"one-move-quit","video_id":"vW8beDw-gbY"},
- {"channel":"@chessclipsforall","story":"legal-mate (private)","video_id":"NNeDAPY4yT0"},
- {"channel":"@chessclipsforall","story":"New York October 1956 (private)","video_id":"-FF9pVOEu_s"},
- {"channel":"@coastguardsaves","story":"ship-tapping","video_id":"HRQe-nACA1w"},
- {"channel":"@coastguardsaves","story":"unknown: 'Who do you think spotted him?' (likely stolen-yacht)","video_id":"ge1MlrxE_3E"}
+ {
+  "channel": "@physicsclipsforall",
+  "story": "rolling-race",
+  "video_id": "nCp56fGhqxY"
+ },
+ {
+  "channel": "@physicsclipsforall",
+  "story": "unknown: 'What will happen?' (25 s, likely ten-newtons; do not post ten-newtons)",
+  "video_id": "6A_sEXV5OgA"
+ },
+ {
+  "channel": "@chessclipsforall",
+  "story": "one-move-quit",
+  "video_id": "vW8beDw-gbY"
+ },
+ {
+  "channel": "@chessclipsforall",
+  "story": "legal-mate (scheduled 2026-12-30 12:00 ET)",
+  "video_id": "NNeDAPY4yT0"
+ },
+ {
+  "channel": "@chessclipsforall",
+  "story": "New York October 1956 (scheduled 2026-12-30 23:04 ET)",
+  "video_id": "-FF9pVOEu_s"
+ },
+ {
+  "channel": "@coastguardsaves",
+  "story": "ship-tapping",
+  "video_id": "HRQe-nACA1w"
+ },
+ {
+  "channel": "@coastguardsaves",
+  "story": "unknown: 'Who do you think spotted him?' (likely stolen-yacht)",
+  "video_id": "ge1MlrxE_3E"
+ },
+ {
+  "channel": "@physicsclipsforall",
+  "story": "falling-apple (private test, awaiting approval)",
+  "title": "Where do you aim? Most people get this wrong",
+  "video_id": "oCgyXhpvCOA"
+ }
 ]
