@@ -16,8 +16,8 @@ Public posting approved for: none yet. (Add a channel here only when Graham says
 Full daily instructions: `prompts/daily.md` (single channel: `prompts/physics.md`, `prompts/chess.md`, `prompts/coast-guard.md`).
 
 ## Daily puzzle (Etsy shop OddPiecePuzzles)
-Full instructions: `prompts/puzzle.md`. Log: `puzzles.json`. Print file tool: `tools/puzzle/print_ready.py`.
-Make a Printify draft and show Graham the picture. Never publish to Etsy until he replies APPROVE to that picture. Puzzle art goes only on the short-lived `puzzle-temp` branch, never on `main`.
+Daily picture: `prompts/puzzle.md`. Making it a product (Graham runs this himself): `prompts/puzzle-make.md`. Log: `puzzles.json`. Print file tool: `tools/puzzle/print_ready.py`.
+The daily run only makes and sends the picture; it never touches Printify or Etsy. Never commit puzzle art here: this repo is public.
 
 ## Tools
 - Physics: `tools/physics-shorts/scripts/physics_short.py` (simulated; no clips needed). Format: guess, wait, payoff. Objects must look clearly different.

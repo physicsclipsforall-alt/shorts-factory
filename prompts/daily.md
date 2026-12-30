@@ -1,4 +1,4 @@
-Make and post today's videos for my three YouTube Shorts channels: one CHESS, one PHYSICS, one COAST GUARD. Also make today's PUZZLE for my Etsy shop. Nobody is watching this run, so do everything yourself and don't stop to ask questions. Never ask me to download a clip.
+Make and post today's videos for my three YouTube Shorts channels: one CHESS, one PHYSICS, one COAST GUARD. Also make today's PUZZLE PICTURE. Nobody is watching this run, so do everything yourself and don't stop to ask questions. Never ask me to download a clip.
 
 # START
 - Attach my GitHub repo physicsclipsforall-alt/shorts-factory with push access, clone it and follow CLAUDE.md.
@@ -9,7 +9,7 @@ Make and post today's videos for my three YouTube Shorts channels: one CHESS, on
 - Work in this order: puzzle, physics, chess, Coast Guard. Finish and post one before starting the next. If one fails, note why and move on.
 
 # PUZZLE: Odd Piece Puzzles on Etsy
-Follow prompts/puzzle.md. One new animal-doing-a-human-chore painting a day, set up as a Printify draft, picture shown to me. It goes on Etsy only after I reply APPROVE.
+Follow prompts/puzzle.md. One new animal-doing-a-human-chore painting a day, sent to me as a picture. Don't touch Printify or Etsy: I turn it into a puzzle myself with prompts/puzzle-make.md.
 
 # PHYSICS: @physicsclipsforall
 
@@ -137,4 +137,4 @@ Follow prompts/puzzle.md. One new animal-doing-a-human-chore painting a day, set
 - Add the story, title, video ID, date and sources to posted.json, then push.
 
 # FINISH
-Send me one short message. Put the puzzle first: the picture, its title and price, and "Reply APPROVE, REDO or NO". Then, for each channel, the video link, the title, the pinned comment to paste (it answers the ending question), and the sources. Say plainly what was skipped or failed and why. Never post filler: skipping a day is better than a weak or unconfirmed video.
+Send me one short message. Put the puzzle first: the picture, its suggested title, and "Like it? Paste your puzzle prompt in this chat." Then, for each channel, the video link, the title, the pinned comment to paste (it answers the ending question), and the sources. Say plainly what was skipped or failed and why. Never post filler: skipping a day is better than a weak or unconfirmed video.

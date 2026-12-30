@@ -1,6 +1,8 @@
 """Turn a generated picture into a 6000x4800 (20x16 in at 300 DPI) puzzle print file.
 Usage: python3 print_ready.py in.png "Out Name.jpg" [left|center|right]
-Also writes "Out Name.preview.jpg" (1500x1200) for Graham to look at."""
+Also writes "Out Name.preview.jpg" (1500x1200) to look at and "Out Name.upload.jpg"
+(full size, under 3.7 MB, for uploading to Printify through Chrome)."""
+import os
 import sys
 import cv2, numpy as np
 from PIL import Image
@@ -27,5 +29,10 @@ for c in range(3):
     u[..., c] = np.clip(u[..., c].astype(np.float32) + n, 0, 255)
 im = Image.fromarray(u[..., ::-1].copy())
 im.save(out, quality=93, dpi=(300, 300))
-im.resize((1500, 1200), Image.LANCZOS).save(out.rsplit(".", 1)[0] + ".preview.jpg", quality=92)
+base = out.rsplit(".", 1)[0]
+for q in range(90, 50, -4):
+    im.save(base + ".upload.jpg", quality=q, dpi=(300, 300))
+    if os.path.getsize(base + ".upload.jpg") < 3_700_000:
+        break
+im.resize((1500, 1200), Image.LANCZOS).save(base + ".preview.jpg", quality=92)
 print(out, im.size)
