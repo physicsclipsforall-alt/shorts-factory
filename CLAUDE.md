@@ -1,0 +1,22 @@
+# Shorts factory: how to make and post
+Channels: Physics clipsforall (@physicsclipsforall), Chessclipsforall (@chessclipsforall), Saves (@coastguardsaves).
+
+## One run
+1. Read `posted.json`. Also read the channel's uploads (Zapier YouTube GET `playlistItems`). Never repeat a story that is in either, private videos included.
+2. Make one 1080x1920 video with the tool below, look at frames of it, and compare the transcript with the script.
+3. Put the MP4 on the `videos` branch and confirm its raw link opens without signing in:
+   `https://raw.githubusercontent.com/physicsclipsforall-alt/shorts-factory/videos/<file>.mp4`
+4. Upload with Zapier YouTube `upload_video` (`video` = that link). Check the channel handle behind the connection first. `made_for_kids` false.
+5. Add slug, channel, title, video id, date and sources to `posted.json`, commit and push to `main`.
+
+Post as **private** until Graham has approved public posting for that channel.
+
+## Tools
+- Physics: `tools/physics-shorts/scripts/physics_short.py` (simulated; no clips needed). Format: guess, wait, payoff. Objects must look clearly different.
+- Chess: `tools/chess-shorts` (animated, no clips) and `tools/chess-cinema/scripts/board.py` (live board on top, real clips and 3D below; the preferred look). Moves must pass python-chess.
+- Coast Guard: `tools/twist-shorts/scripts/make_short.py` with `stories.json` (needs commons.wikimedia.org and upload.wikimedia.org).
+
+## Rules
+- Real rescues and real games: confirm facts on the web first and leave out anything unconfirmed. Actors are never presented as real players.
+- Footage: public domain, CC0, CC BY with credit, or Mixkit "Free License" only. Never commit raw stock clips here.
+- One effect at most, real CC0 music kept low, a twist, and an ending question. Vary the format so videos are not near-copies.

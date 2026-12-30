@@ -1,0 +1,859 @@
+[
+ {
+  "slug": "stolen-yacht",
+  "status": "done",
+  "title": "The Rescue Video Got Him Caught",
+  "credit": "Video: U.S. Coast Guard",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/ATC_Mobile_MH-60_aircrew_rescues_a_mariner_at_the_mouth_of_the_Columbia_River_near_Astoria.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:ATC_Mobile_MH-60_aircrew_rescues_a_mariner_at_the_mouth_of_the_Columbia_River_near_Astoria.webm",
+  "facts": "Feb 3 2023. Man rescued from yacht, discharged from hospital, then recognized from the rescue video and arrested. Keep \"police say\".",
+  "fact_sources": [
+   "https://www.kiro7.com/news/weird-news/arrest-made-stolen/KRPSQJ6YI5FP6VDGHQWJX5V77U/"
+  ],
+  "music": "dark-beat",
+  "lines": [
+   {
+    "say": "Police say this man stole a yacht.",
+    "caps": [
+     "POLICE SAY THIS MAN",
+     "*STOLE* A YACHT"
+    ],
+    "gap": 0.12
+   },
+   {
+    "say": "His getaway ended... right here.",
+    "caps": [
+     "HIS *GETAWAY* ENDED",
+     "*RIGHT HERE*"
+    ],
+    "gap": 0.45
+   },
+   {
+    "say": "The Coast Guard saved his life.",
+    "caps": [
+     "THE COAST GUARD",
+     "*SAVED* HIS LIFE"
+    ],
+    "gap": 0.15
+   },
+   {
+    "say": "He walked out of the hospital a free man.",
+    "caps": [
+     "HE WALKED OUT OF",
+     "THE HOSPITAL",
+     "A *FREE MAN*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Then they posted the rescue video.",
+    "caps": [
+     "THEN THEY POSTED",
+     "THE *RESCUE VIDEO*"
+    ],
+    "gap": 0.2
+   },
+   {
+    "say": "And guess who recognized him?",
+    "caps": [
+     "AND GUESS WHO",
+     "*RECOGNIZED* HIM?"
+    ],
+    "gap": 0.12
+   }
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "src": 17.0,
+    "cx": 0.516,
+    "zoom": [
+     1,
+     1.03
+    ],
+    "bars": [
+     0.3125,
+     0.6867
+    ]
+   },
+   {
+    "line": 1,
+    "src": 18.84,
+    "cx": 0.529,
+    "zoom": [
+     1.03,
+     1.07
+    ],
+    "bars": [
+     0.3125,
+     0.6867
+    ]
+   },
+   {
+    "line": 2,
+    "src": 29.4,
+    "cx": 0.5,
+    "zoom": [
+     1,
+     1.08
+    ]
+   },
+   {
+    "line": 3,
+    "src": 24.0,
+    "cx": 0.529,
+    "cy": 0.47,
+    "zoom": [
+     1.05,
+     1.3
+    ],
+    "bars": [
+     0.3125,
+     0.6867
+    ]
+   },
+   {
+    "line": 4,
+    "src": 10.75,
+    "cx": 0.539,
+    "zoom": [
+     1,
+     1.12
+    ],
+    "bars": [
+     0.3125,
+     0.6867
+    ],
+    "caption": "high"
+   },
+   {
+    "line": 5,
+    "src": [
+     15.31,
+     17.0
+    ],
+    "cx": 0.516,
+    "zoom": [
+     1,
+     1
+    ],
+    "bars": [
+     0.3125,
+     0.6867
+    ]
+   }
+  ],
+  "pinned_comment": "He'd also been accused of leaving a dead fish at the Goonies house.",
+  "hit": {
+   "line": 1,
+   "src": 19.3
+  },
+  "ambience": [
+   10.9,
+   26.4
+  ]
+ },
+ {
+  "slug": "ship-tapping",
+  "status": "done",
+  "title": "They Heard Tapping Inside The Sunken Ship",
+  "credit": "Video: U.S. Coast Guard",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Coast_guard_rescue_Golden_Ray_video.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Coast_guard_rescue_Golden_Ray_video.webm",
+  "facts": "Golden Ray, Georgia, Sept 8 2019. 24 aboard, 20 rescued, fire forced crews back, tapping heard overnight, all 4 rescued alive about 36 hours later.",
+  "fact_sources": [
+   "https://www.goodmorningamerica.com/news/story/rescue-teams-make-contact-crew-members-inside-capsized-65483916",
+   "https://www.pbs.org/newshour/nation/crewmen-on-capsized-cargo-ship-rescued-from-worst-possible-conditions"
+  ],
+  "music": "cinematic",
+  "lines": [
+   {
+    "say": "Four men are trapped inside this ship.",
+    "caps": [
+     "*FOUR MEN* ARE TRAPPED",
+     "INSIDE THIS SHIP"
+    ],
+    "gap": 0.15
+   },
+   {
+    "say": "It rolled over with twenty four people on board.",
+    "caps": [
+     "IT *ROLLED OVER*",
+     "WITH 24 PEOPLE",
+     "ON BOARD"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Twenty got out. Then fire forced the rescuers back.",
+    "caps": [
+     "*20* GOT OUT",
+     "THEN *FIRE* FORCED",
+     "THE RESCUERS BACK"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "That night, they heard something inside the hull.",
+    "caps": [
+     "THAT NIGHT",
+     "THEY *HEARD SOMETHING*",
+     "INSIDE THE HULL"
+    ],
+    "gap": 1.05
+   },
+   {
+    "say": "Tapping.",
+    "caps": [
+     "*TAPPING*"
+    ],
+    "gap": 0.45
+   },
+   {
+    "say": "So who was still alive in there?",
+    "caps": [
+     "SO WHO WAS",
+     "*STILL ALIVE* IN THERE?"
+    ],
+    "gap": 0.12
+   }
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "src": 25.0,
+    "cx": 0.45,
+    "cy": 0.5,
+    "zoom": [
+     1,
+     1.1
+    ]
+   },
+   {
+    "line": 1,
+    "src": 33.0,
+    "cx": 0.52,
+    "cy": 0.52,
+    "zoom": [
+     1.05,
+     1.15
+    ]
+   },
+   {
+    "line": 2,
+    "share": 0.42,
+    "src": 22.3,
+    "cx": 0.57,
+    "zoom": [
+     1,
+     1.08
+    ]
+   },
+   {
+    "line": 2,
+    "share": 0.58,
+    "src": 29.1,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": [
+     1.15,
+     1.35
+    ]
+   },
+   {
+    "line": 3,
+    "src": 13.2,
+    "cx": 0.5,
+    "cy": 0.47,
+    "zoom": [
+     1.2,
+     2.0
+    ]
+   },
+   {
+    "line": 4,
+    "src": 27.2,
+    "cx": 0.42,
+    "cy": 0.5,
+    "zoom": [
+     1.6,
+     1.85
+    ]
+   },
+   {
+    "line": 5,
+    "src": [
+     23.25,
+     25.0
+    ],
+    "cx": 0.45,
+    "cy": 0.5,
+    "zoom": [
+     1,
+     1
+    ]
+   }
+  ],
+  "pinned_comment": "All four came out alive, after about 36 hours in the dark.",
+  "hit": {
+   "line": 4
+  },
+  "knocks": {
+   "line": 3,
+   "back": 0.95,
+   "n": 3,
+   "every": 0.28
+  },
+  "ambience": [
+   2,
+   20
+  ]
+ },
+ {
+  "slug": "cruise-overboard",
+  "status": "todo",
+  "title": "He Went To The Bathroom And Woke Up In The Ocean",
+  "credit": "Video: U.S. Coast Guard",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Coast_Guard_rescues_overboard_cruise_ship_passenger_near_Southwest_Pass%2C_La..webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Coast_Guard_rescues_overboard_cruise_ship_passenger_near_Southwest_Pass%2C_La..webm",
+  "facts": "Carnival Valor, Nov 23-24 2022. Passenger, 28, says he left for the bathroom about 11pm and woke in the water; nearly 20 hours by his account; spotted by a bulk carrier crew. Attribute his account with \"says\".",
+  "fact_sources": [
+   "https://abc7news.com/post/carnival-overboard-passenger-cruise-ship-man-james-michael-grimes-abc-news/12518369/"
+  ],
+  "music": "dark-beat",
+  "lines": [
+   {
+    "say": "This man went on a cruise, and left to use the bathroom.",
+    "caps": [
+     "THIS MAN WENT",
+     "ON A *CRUISE*",
+     "AND LEFT TO USE",
+     "THE *BATHROOM*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "He says he woke up in the ocean.",
+    "caps": [
+     "HE SAYS HE *WOKE UP*",
+     "IN THE *OCEAN*"
+    ],
+    "gap": 0.35
+   },
+   {
+    "say": "No ship in sight.",
+    "caps": [
+     "*NO SHIP* IN SIGHT"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Nobody reported him missing until the next day.",
+    "caps": [
+     "NOBODY REPORTED",
+     "HIM *MISSING*",
+     "UNTIL THE *NEXT DAY*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Almost twenty hours later, a crew spotted something in the water.",
+    "caps": [
+     "ALMOST *20 HOURS* LATER",
+     "A CREW SPOTTED",
+     "*SOMETHING* IN THE WATER"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "What was it?",
+    "caps": [
+     "*WHAT* WAS IT?"
+    ],
+    "gap": 0.12
+   }
+  ],
+  "shots": [],
+  "pinned_comment": "He was alive. The Coast Guard called it a Thanksgiving miracle."
+ },
+ {
+  "slug": "island-twice",
+  "status": "todo",
+  "title": "The Same Island Trapped Them Twice",
+  "credit": "Video: U.S. Coast Guard, 2020",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Coast_Guard%2C_partners_rescue_three_stranded_mariners_from_island_in_Federated_States_of_Micronesia.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Coast_Guard%2C_partners_rescue_three_stranded_mariners_from_island_in_Federated_States_of_Micronesia.webm",
+  "facts": "Footage is the AUGUST 2020 Pikelot rescue (SOS). In April 2024 three other men were rescued there after writing HELP; one rescuer was their third/fourth cousin. Never present the 2020 footage as 2024.",
+  "fact_sources": [
+   "https://www.cbsnews.com/amp/news/help-sign-tiny-pacific-island-coast-guard-rescues-stranded-mariners",
+   "https://www.wsbtv.com/news/trending/help-written-palm-fronds-leads-atoll-rescue/OHJIF7552NE2DMEAKUT7RH2IOM/"
+  ],
+  "music": "cinematic",
+  "lines": [
+   {
+    "say": "Three men wrote S O S on a deserted island.",
+    "caps": [
+     "3 MEN WROTE *SOS*",
+     "ON A *DESERTED ISLAND*"
+    ],
+    "gap": 0.2
+   },
+   {
+    "say": "It worked.",
+    "caps": [
+     "IT *WORKED*"
+    ],
+    "gap": 0.4
+   },
+   {
+    "say": "Four years later, three more men got stranded on the same island.",
+    "caps": [
+     "*4 YEARS LATER*",
+     "3 MORE MEN",
+     "GOT STRANDED ON",
+     "THE *SAME ISLAND*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "They wrote HELP.",
+    "caps": [
+     "THEY WROTE *HELP*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "And when the rescue boat landed, one rescuer was related to them.",
+    "caps": [
+     "WHEN THE RESCUE",
+     "BOAT LANDED",
+     "ONE RESCUER WAS",
+     "*RELATED* TO THEM"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Guess how.",
+    "caps": [
+     "*GUESS HOW*"
+    ],
+    "gap": 0.12
+   }
+  ],
+  "shots": [],
+  "pinned_comment": "They were his cousins. (Footage is from the first rescue, in 2020.)"
+ },
+ {
+  "slug": "roof-burglar",
+  "status": "todo",
+  "title": "He Called For Help... From Inside The Store He Was Breaking Into",
+  "credit": "Video: Volusia County Sheriff's Office",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Thirsty_Burglar_Gets_Stuck_On_Store_Roof_Trying_To_Break_in.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Thirsty_Burglar_Gets_Stuck_On_Store_Roof_Trying_To_Break_in.webm",
+  "facts": "DeLand FL, Sept 2018. Man found stuck on a store roof, told deputies he tried to get in because he was thirsty; charged with attempted burglary. Do not name him; keep \"deputies say\".",
+  "fact_sources": [
+   "https://commons.wikimedia.org/wiki/File:Thirsty_Burglar_Gets_Stuck_On_Store_Roof_Trying_To_Break_in.webm"
+  ],
+  "music": "heist",
+  "lines": [
+   {
+    "say": "A store owner shows up to work and hears someone yelling for help.",
+    "caps": [
+     "A STORE OWNER",
+     "SHOWS UP TO WORK",
+     "AND HEARS SOMEONE",
+     "YELLING FOR *HELP*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "It's coming from the roof.",
+    "caps": [
+     "IT'S COMING FROM",
+     "THE *ROOF*"
+    ],
+    "gap": 0.4
+   },
+   {
+    "say": "Deputies say he climbed a tree to get up there.",
+    "caps": [
+     "DEPUTIES SAY HE",
+     "*CLIMBED A TREE*",
+     "TO GET UP THERE"
+    ],
+    "gap": 0.25
+   },
+   {
+    "say": "Then he got stuck.",
+    "caps": [
+     "THEN HE GOT *STUCK*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "His reason for breaking in?",
+    "caps": [
+     "HIS *REASON* FOR",
+     "BREAKING IN?"
+    ],
+    "gap": 0.15
+   }
+  ],
+  "shots": [],
+  "pinned_comment": "He said he was thirsty."
+ },
+ {
+  "slug": "phone-sos",
+  "status": "todo",
+  "title": "He Never Called 911. So Who Did?",
+  "credit": "Video: Martin County Sheriff's Office",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Body-Cam_Shows_The_Intense_Moments_Deputies_Found_Submerged_Vehicle_After_Cell-phone_S.O.S_Signal_Alerted_911_Dispatchers_%281_of_2%29.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Body-Cam_Shows_The_Intense_Moments_Deputies_Found_Submerged_Vehicle_After_Cell-phone_S.O.S_Signal_Alerted_911_Dispatchers_%281_of_2%29.webm",
+  "facts": "Martin County FL, March 1 2023, about 1am. Driver swerved for an animal, car upside down in a canal; phone sent crash coordinates automatically; he was saved.",
+  "fact_sources": [
+   "https://commons.wikimedia.org/wiki/File:Body-Cam_Shows_The_Intense_Moments_Deputies_Found_Submerged_Vehicle_After_Cell-phone_S.O.S_Signal_Alerted_911_Dispatchers_(1_of_2).webm"
+  ],
+  "music": "cinematic",
+  "lines": [
+   {
+    "say": "One A M. A car is upside down in a black canal.",
+    "caps": [
+     "*1 A.M.*",
+     "A CAR IS *UPSIDE DOWN*",
+     "IN A BLACK CANAL"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "The driver is still inside.",
+    "caps": [
+     "THE DRIVER IS",
+     "*STILL INSIDE*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "On a dark, deserted road.",
+    "caps": [
+     "ON A DARK",
+     "*DESERTED* ROAD"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "But somebody sent deputies his exact location.",
+    "caps": [
+     "BUT SOMEBODY SENT",
+     "DEPUTIES HIS",
+     "*EXACT LOCATION*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "And it wasn't him.",
+    "caps": [
+     "AND IT *WASN'T HIM*"
+    ],
+    "gap": 0.12
+   }
+  ],
+  "shots": [],
+  "pinned_comment": "It was his phone. It felt the crash and sent an SOS by itself."
+ },
+ {
+  "slug": "seconds-before-blast",
+  "status": "todo",
+  "title": "Seconds After They Pulled Him Out...",
+  "credit": "Video: Cypress Police Department",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Police_Dashcam_Shows_Mobile_Home_Explosion_in_Cypress%2C_California.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Police_Dashcam_Shows_Mobile_Home_Explosion_in_Cypress%2C_California.webm",
+  "facts": "Cypress CA, March 2018. Officers pulled a man away from a burning mobile home right before it exploded; firefighters blamed oxygen tanks.",
+  "fact_sources": [
+   "https://commons.wikimedia.org/wiki/File:Police_Dashcam_Shows_Mobile_Home_Explosion_in_Cypress,_California.webm"
+  ],
+  "music": "cinematic",
+  "lines": [
+   {
+    "say": "This man refused to let go.",
+    "caps": [
+     "THIS MAN *REFUSED*",
+     "TO *LET GO*"
+    ],
+    "gap": 0.25
+   },
+   {
+    "say": "He was fighting a house fire by himself.",
+    "caps": [
+     "HE WAS FIGHTING",
+     "A *FIRE*",
+     "BY HIMSELF"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Officers grabbed him and pulled.",
+    "caps": [
+     "OFFICERS *GRABBED HIM*",
+     "AND PULLED"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Watch what happens right after.",
+    "caps": [
+     "WATCH WHAT HAPPENS",
+     "*RIGHT AFTER*"
+    ],
+    "gap": 0.8
+   },
+   {
+    "say": "Guess what was inside the house.",
+    "caps": [
+     "GUESS WHAT WAS",
+     "*INSIDE* THE HOUSE"
+    ],
+    "gap": 0.12
+   }
+  ],
+  "shots": [],
+  "pinned_comment": "Oxygen tanks, according to firefighters."
+ },
+ {
+  "slug": "fake-fall",
+  "status": "todo",
+  "title": "His Escape Plan Started With A Fall",
+  "credit": "Video: Flagler County Sheriff's Office",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/K-9_Apprehends_Escaped_Inmate_Hiding_in_Woods.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:K-9_Apprehends_Escaped_Inmate_Hiding_in_Woods.webm",
+  "facts": "Flagler County FL, July 27 2024. Inmate escaped from hospital on foot, caught 7 hours later by a K-9 team after he asked a gas station clerk to use the phone; detectives say he faked the injury. Do not name him.",
+  "fact_sources": [
+   "https://commons.wikimedia.org/wiki/File:K-9_Apprehends_Escaped_Inmate_Hiding_in_Woods.webm"
+  ],
+  "music": "heist",
+  "lines": [
+   {
+    "say": "Detectives say this inmate faked a fall in jail.",
+    "caps": [
+     "DETECTIVES SAY",
+     "THIS INMATE",
+     "*FAKED A FALL*"
+    ],
+    "gap": 0.25
+   },
+   {
+    "say": "They took him to a hospital. He ran.",
+    "caps": [
+     "THEY TOOK HIM",
+     "TO A *HOSPITAL*",
+     "*HE RAN*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Helicopters, drones, bloodhounds, for seven hours.",
+    "caps": [
+     "*HELICOPTERS*",
+     "*DRONES*",
+     "*BLOODHOUNDS*",
+     "FOR *7 HOURS*"
+    ],
+    "gap": 0.35
+   },
+   {
+    "say": "Then he made one mistake, at a gas station.",
+    "caps": [
+     "THEN HE MADE",
+     "*ONE MISTAKE*",
+     "AT A GAS STATION"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "What did he ask for?",
+    "caps": [
+     "WHAT DID HE",
+     "*ASK FOR?*"
+    ],
+    "gap": 0.12
+   }
+  ],
+  "shots": [],
+  "pinned_comment": "To use the phone. The clerk reported him."
+ },
+ {
+  "slug": "canal-dog",
+  "status": "todo",
+  "title": "The Kayak Rescue Failed. So He Jumped.",
+  "credit": "Video: Flagler County Sheriff's Office",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Floridian_deputy_jumps_into_canal_to_rescue_stranded_dog_in_Palm_Coast%2C_Florida.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Floridian_deputy_jumps_into_canal_to_rescue_stranded_dog_in_Palm_Coast%2C_Florida.webm",
+  "facts": "Palm Coast FL, Oct 26 2024. Woman in a kayak could not get the dog; deputy took the kayak, jumped off, pulled the dog in; reunited with owner.",
+  "fact_sources": [
+   "https://commons.wikimedia.org/wiki/File:Floridian_deputy_jumps_into_canal_to_rescue_stranded_dog_in_Palm_Coast,_Florida.webm"
+  ],
+  "music": "dark-beat",
+  "lines": [
+   {
+    "say": "This dog is running out of time.",
+    "caps": [
+     "THIS DOG IS",
+     "*RUNNING OUT OF TIME*"
+    ],
+    "gap": 0.25
+   },
+   {
+    "say": "A woman in a kayak tried to save it. She couldn't.",
+    "caps": [
+     "A WOMAN IN A KAYAK",
+     "TRIED TO SAVE IT",
+     "*SHE COULDN'T*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "So a deputy borrowed her kayak.",
+    "caps": [
+     "SO A DEPUTY",
+     "*BORROWED* HER KAYAK"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Then, he did this.",
+    "caps": [
+     "THEN HE DID *THIS*"
+    ],
+    "gap": 0.7
+   },
+   {
+    "say": "And guess who got their dog back?",
+    "caps": [
+     "AND GUESS WHO GOT",
+     "THEIR *DOG BACK?*"
+    ],
+    "gap": 0.12
+   }
+  ],
+  "shots": [],
+  "pinned_comment": "Its owner. They were reunited later."
+ },
+ {
+  "slug": "spike-strip-mustang",
+  "status": "todo",
+  "title": "He Got Past The First Deputy",
+  "credit": "Video: Trousdale County Sheriff's Office",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Reckless_Driver_Yanked_Out_of_Car_After_Swerving_at_Deputy_During_Chase.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Reckless_Driver_Yanked_Out_of_Car_After_Swerving_at_Deputy_During_Chase.webm",
+  "facts": "Trousdale County TN, Sept 3 2025. Deputies say a Mustang driver swerved toward a deputy laying spike strips and accelerated; another deputy ended it with a PIT. Charged; outcome not checked. Do not name him.",
+  "fact_sources": [
+   "https://commons.wikimedia.org/wiki/File:Reckless_Driver_Yanked_Out_of_Car_After_Swerving_at_Deputy_During_Chase.webm"
+  ],
+  "music": "dark-beat",
+  "lines": [
+   {
+    "say": "This deputy is about to stop a Mustang with spike strips.",
+    "caps": [
+     "THIS DEPUTY IS",
+     "ABOUT TO STOP",
+     "A *MUSTANG*",
+     "WITH *SPIKE STRIPS*"
+    ],
+    "gap": 0.25
+   },
+   {
+    "say": "Deputies say the driver saw him, and swerved right at him.",
+    "caps": [
+     "DEPUTIES SAY",
+     "THE DRIVER *SWERVED*",
+     "*RIGHT AT HIM*"
+    ],
+    "gap": 0.5
+   },
+   {
+    "say": "Then hit the gas.",
+    "caps": [
+     "THEN *HIT THE GAS*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "He made it past the first deputy.",
+    "caps": [
+     "HE GOT PAST THE",
+     "*FIRST* DEPUTY"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "So who was right behind him?",
+    "caps": [
+     "SO WHO WAS",
+     "*RIGHT BEHIND HIM?*"
+    ],
+    "gap": 0.12
+   }
+  ],
+  "shots": [],
+  "pinned_comment": "The second deputy, who spun him out."
+ },
+ {
+  "slug": "truck-fire",
+  "status": "todo",
+  "title": "The Man Who Saved Him Was Just Driving By",
+  "credit": "Video: Stanislaus County Sheriff's Office",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bodycam_Shows_Rescue_of_Man_From_Burning_Car_in_Stanislaus_County%2C_California.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Bodycam_Shows_Rescue_of_Man_From_Burning_Car_in_Stanislaus_County%2C_California.webm",
+  "facts": "Stanislaus County CA, June 21 2020. Deputy and a passer-by pulled a driver from a burning pickup; the driver remembers little of the crash or rescue.",
+  "fact_sources": [
+   "https://commons.wikimedia.org/wiki/File:Bodycam_Shows_Rescue_of_Man_From_Burning_Car_in_Stanislaus_County,_California.webm"
+  ],
+  "music": "cinematic",
+  "lines": [
+   {
+    "say": "There's a man inside this burning truck.",
+    "caps": [
+     "THERE'S A MAN",
+     "INSIDE THIS",
+     "*BURNING TRUCK*"
+    ],
+    "gap": 0.25
+   },
+   {
+    "say": "A deputy runs straight at the flames.",
+    "caps": [
+     "A DEPUTY RUNS",
+     "STRAIGHT AT",
+     "THE *FLAMES*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "But he's not alone. A stranger pulled over too.",
+    "caps": [
+     "BUT HE'S *NOT ALONE*",
+     "A *STRANGER*",
+     "PULLED OVER TOO"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Together, they got him out.",
+    "caps": [
+     "TOGETHER THEY",
+     "*GOT HIM OUT*"
+    ],
+    "gap": 0.4
+   },
+   {
+    "say": "What does the driver remember about it?",
+    "caps": [
+     "WHAT DOES THE",
+     "DRIVER *REMEMBER?*"
+    ],
+    "gap": 0.12
+   }
+  ],
+  "shots": [],
+  "pinned_comment": "Almost nothing."
+ }
+]

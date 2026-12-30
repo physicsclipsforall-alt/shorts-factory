@@ -1,0 +1,6 @@
+__pycache__/
+*.mp4
+cache/
+work/
+out/
+node_modules/

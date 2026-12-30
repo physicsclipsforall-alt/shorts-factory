@@ -1,0 +1,41 @@
+NAME='chess-cinema-mate-in-one'; MUSIC='cinematic'; HIT=None
+LINES=[
+("This world champion was just about to walk away from the board,",.05,['THIS *WORLD CHAMPION*|p','WAS JUST ABOUT','TO *WALK AWAY*|y','FROM THE BOARD']),
+("when he realized he'd made one of the worst mistakes in chess history.",.3,['WHEN HE *REALIZED*|c',"HE'D MADE ONE OF",'THE *WORST MISTAKES*|r','IN CHESS HISTORY']),
+("He was playing a computer, with a million dollars on the line.",.25,['HE WAS PLAYING','A *COMPUTER*|c','WITH A','*MILLION DOLLARS*|g','ON THE LINE']),
+("He thought for a few minutes,",.1,['HE THOUGHT','FOR A *FEW MINUTES*|y']),
+("then slid his queen deep into enemy territory.",.3,['THEN SLID','HIS *QUEEN*|p','DEEP INTO','*ENEMY TERRITORY*|r']),
+("It attacked the computer's own queen.",.25,['IT *ATTACKED*|r',"THE COMPUTER'S",'OWN *QUEEN*|p']),
+("So he calmly stood up, and picked up his cup.",.3,['SO HE *CALMLY*|c','STOOD UP','AND PICKED UP','HIS *CUP*|y']),
+("But he missed one square, right next to his own king.",.3,['BUT HE *MISSED*|r','*ONE SQUARE*|y','RIGHT NEXT TO','HIS *OWN KING*|p']),
+("The computer didn't.",.35,['THE COMPUTER','*DIDN\'T*|r']),
+("Queen to h seven.",.35,['*QUEEN*|p','TO *H7*|r']),
+("Checkmate.",.65,['*CHECKMATE*|r']),
+("So how does the best player in the world miss a checkmate in one move?",.5,['SO HOW DOES','THE *BEST PLAYER*|p','IN THE WORLD','MISS A *CHECKMATE*|r','IN *ONE MOVE?*|y'])]
+E3=['e3','e3',0]
+M=['h7','h7',0]
+SHOTS=[
+[dict(share=1.1,cam=[[6.6,1.7,1.0],[6.0,1.5,.2]],look=[[3.3,1.15,-3.6],[3.4,1.2,-3.6]],fov=[38,35],bq=E3),
+ dict(share=.9,cam=[[2.4,3.1,1.0],[1.6,3.3,.6]],look=[[0,1.9,-8],[0,2.1,-9]],fov=[46,48],bq=E3,anim=dict(chair=(.05,1,0,2.6)))],
+[dict(share=.8,cam=[[1.2,2.0,-6.6],[1.9,1.6,-6.0]],look=[[3.0,.8,-3],[3.2,.7,-3]],fov=[40,36],bq=E3),
+ dict(share=.7,cam=[[-6.2,4.4,-7.4],[-5.2,3.9,-7.0]],look=[[.8,.3,-.8],[.8,.3,-.8]],fov=[38,36],bq=E3,roll=.08),
+ dict(share=1,cam=[[7.6,4.0,.2],[6.7,3.3,-.4]],look=[[3.3,.45,-2.9],[3.3,.45,-2.9]],fov=[34,31],bq=E3,glow=1,ring=.15)],
+[dict(share=.9,cam=[[-1.4,1.9,-6.0],[-.6,2.1,-4.6]],look=[[0,2.5,7],[0,2.7,7]],fov=[44,40]),
+ dict(share=.6,cam=[[5.2,2.5,1.2],[4.6,2.6,1.6]],look=[[0,3.0,7],[0,3.0,7]],fov=[44,42],roll=-.07),
+ dict(share=1.2,cam=[[-10.6,2.0,-2.2],[-9.6,1.4,-1.5]],look=[[-6.6,.2,1.6],[-6.6,.25,1.6]],fov=[36,33])],
+[dict(cam=[[3.5,1.5,-7.2],[4.3,1.1,-6.0]],look=[[6,.35,-.6],[6,.35,-.6]],fov=[33,29],anim=dict(clock=(0,1,1500,1260)))],
+[dict(share=.7,cam=[[-6.4,1.8,-5.6],[-5.9,1.5,-5.0]],look=[[-3.5,.95,-2.5],[-3.5,.95,-2.5]],fov=[36,33]),
+ dict(share=1.3,cam=[[-2.3,1.6,-2.6],[-1.8,1.2,-2.9]],look=[[0,.8,0],[0,.85,0]],fov=[42,38],follow='bq',bq=['a7','e3',0],anim=dict(bqm=(.0,.72,0,1)),slam=.72)],
+[dict(share=1,cam=[[-1.0,2.0,-.9],[-.7,1.8,-.7]],look=[[2.6,.7,3.2],[2.8,.7,3.3]],fov=[40,34],bq=E3),
+ dict(share=.9,cam=[[4.6,1.0,1.4],[4.1,1.1,1.3]],look=[[.5,.85,.9],[.5,.85,.9]],fov=[36,33],bq=E3)],
+[dict(share=.95,cam=[[3.0,2.7,2.5],[2.6,2.9,2.1]],look=[[0,1.8,-8],[0,1.9,-9]],fov=[46,48],bq=E3,anim=dict(chair=(0,1,.2,3.0))),
+ dict(share=1.05,cam=[[-8.3,1.5,-7.7],[-8.1,1.6,-7.5]],look=[[-5.6,.3,-4.2],[-5.7,.6,-4.2]],fov=[34,34],bq=E3,anim=dict(cup=(.2,1,0,.95)))],
+[dict(share=.6,cam=[[.2,7.5,-2.0],[1.4,6.2,-2.4]],look=[[1.4,0,-1.6],[2.6,0,-2.5]],fov=[42,38],bq=E3),
+ dict(share=.6,cam=[[3.6,6.2,-1.9],[3.5,5.2,-2.1]],look=[[3.3,0,-2.6],[3.3,0,-2.6]],fov=[34,32],bq=E3,glow=1,ring=.08),
+ dict(share=1,cam=[[7.4,3.2,-.6],[6.7,2.6,-1.0]],look=[[3.3,.6,-3.0],[3.3,.65,-3.0]],fov=[34,31],bq=E3,glow=1)],
+[dict(cam=[[.4,2.4,-3.6],[.2,2.7,-1.6]],look=[[0,2.7,7],[0,2.75,7]],fov=[38,34],bq=E3,screen='red')],
+[dict(cam=[[-2.3,1.9,2.9],[-1.6,1.3,2.4]],look=[[.3,.8,-.3],[.2,.85,-.2]],fov=[42,38],follow='wq',bq=E3,wq=['e4','h7',0,.35],anim=dict(wqm=(.05,.72,0,1)),slam=.72,hit=1,glow=.8)],
+[dict(cam=[[6.9,2.5,-2.6],[6.4,2.1,-3.0]],look=[[2.9,.75,-3.3],[2.7,.45,-3.3]],fov=[38,36],bq=E3,wq=M,anim=dict(fall=(.12,.55,0,1)),slam=.55)],
+[dict(share=.7,cam=[[.4,1.7,-7.6],[1.0,1.5,-7.2]],look=[[3.0,.5,-3.2],[3.0,.5,-3.2]],fov=[36,34],bq=E3,wq=M,fall=1),
+ dict(share=.8,cam=[[2.4,3.1,1.0],[2.1,3.2,.8]],look=[[0,1.9,-9],[0,2.0,-9]],fov=[44,46],bq=E3,wq=M,fall=1,chair=3.0),
+ dict(share=1.2,cam=[[5.4,3.8,-7.8],[3.0,5.9,-9.4]],look=[[2.4,.2,-2.6],[.6,.4,-.6]],fov=[38,44],bq=E3,wq=M,fall=1,screen='red')]]

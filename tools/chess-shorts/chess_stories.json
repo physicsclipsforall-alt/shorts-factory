@@ -1,0 +1,1874 @@
+[
+ {
+  "slug": "king-hunt",
+  "title": "His King Walked Across The Entire Board",
+  "label": "Lasker vs Thomas, London 1912",
+  "theme": "wood",
+  "music": "dark-beat",
+  "start": 20,
+  "hit_ply": 21,
+  "pgn": "1. d4 e6 2. Nf3 f5 3. Nc3 Nf6 4. Bg5 Be7 5. Bxf6 Bxf6 6. e4 fxe4 7. Nxe4 b6 8. Ne5 O-O 9. Bd3 Bb7 10. Qh5 Qe7 11. Qxh7+ Kxh7 12. Nxf6+ Kh6 13. Neg4+ Kg5 14. h4+ Kf4 15. g3+ Kf3 16. Be2+ Kg2 17. Rh2+ Kg1 18. Kd2#",
+  "lines": [
+   {
+    "say": "This king is about to take the worst walk in chess.",
+    "caps": [
+     "THIS *KING* IS ABOUT",
+     "TO TAKE THE",
+     "*WORST WALK* IN CHESS"
+    ],
+    "to": 20,
+    "gap": 0.25,
+    "face": {
+     "w": "smug",
+     "b": "happy"
+    },
+    "circle": "bk",
+    "at": 0.3
+   },
+   {
+    "say": "White gives away his queen.",
+    "caps": [
+     "WHITE *GIVES AWAY*",
+     "HIS *QUEEN*"
+    ],
+    "to": 22,
+    "gap": 0.3,
+    "mark": {
+     "ply": 21,
+     "text": "!!"
+    },
+    "from": 0.35,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "shock"
+    }
+   },
+   {
+    "say": "And now the king can never go home.",
+    "caps": [
+     "AND NOW THE KING",
+     "CAN *NEVER GO HOME*"
+    ],
+    "to": 24,
+    "gap": 0.25,
+    "face": {
+     "w": "smug",
+     "b": "sweat",
+     "focus": "b"
+    },
+    "arrow": "g8",
+    "tag": "LOCKED OUT"
+   },
+   {
+    "say": "Check. Check. Check. Check. Check.",
+    "caps": [
+     "*CHECK*",
+     "*CHECK*",
+     "*CHECK*",
+     "*CHECK*",
+     "*CHECK*"
+    ],
+    "to": 34,
+    "gap": 0.2,
+    "from": 0.0,
+    "until": 1.0,
+    "face": {
+     "w": "happy",
+     "b": "shock",
+     "focus": "b"
+    }
+   },
+   {
+    "say": "He's on the wrong side of the board.",
+    "caps": [
+     "HE'S ON THE",
+     "*WRONG SIDE*",
+     "OF THE BOARD"
+    ],
+    "to": 34,
+    "gap": 0.25,
+    "face": {
+     "w": "smug",
+     "b": "sad"
+    },
+    "circle": "bk"
+   },
+   {
+    "say": "White has two ways to end it. Can you find both?",
+    "caps": [
+     "WHITE HAS *TWO WAYS*",
+     "TO END IT",
+     "CAN YOU *FIND BOTH?*"
+    ],
+    "to": 34,
+    "gap": 0.1,
+    "face": {
+     "w": "smug",
+     "b": "dead"
+    }
+   }
+  ],
+  "pin": "Kd2 is mate, and so is castling queenside. He picked Kd2.",
+  "speed": 1.28
+ },
+ {
+  "slug": "opera",
+  "title": "He Beat Two Royals During An Opera",
+  "label": "Morphy vs Duke & Count, Paris 1858",
+  "theme": "violet",
+  "music": "cinematic",
+  "start": 18,
+  "hit_ply": 31,
+  "pgn": "1. e4 e5 2. Nf3 d6 3. d4 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6 7. Qb3 Qe7 8. Nc3 c6 9. Bg5 b5 10. Nxb5 cxb5 11. Bxb5+ Nbd7 12. O-O-O Rd8 13. Rxd7 Rxd7 14. Rd1 Qe6 15. Bxd7+ Nxd7 16. Qb8+ Nxb8 17. Rd8#",
+  "lines": [
+   {
+    "say": "He played this game in the middle of an opera.",
+    "caps": [
+     "HE PLAYED THIS GAME",
+     "IN THE MIDDLE",
+     "OF AN *OPERA*"
+    ],
+    "to": 18,
+    "gap": 0.25,
+    "face": {
+     "w": "think",
+     "b": "happy"
+    }
+   },
+   {
+    "say": "Against a duke and a count, teaming up.",
+    "caps": [
+     "AGAINST A *DUKE*",
+     "AND A *COUNT*",
+     "TEAMING UP"
+    ],
+    "to": 18,
+    "gap": 0.25,
+    "face": {
+     "w": "think",
+     "b": "smug",
+     "focus": "b"
+    },
+    "tag": "2 VS 1"
+   },
+   {
+    "say": "He gives up a knight.",
+    "caps": [
+     "HE GIVES UP",
+     "A *KNIGHT*"
+    ],
+    "to": 20,
+    "gap": 0.25,
+    "from": 0.1,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "happy"
+    }
+   },
+   {
+    "say": "Then a rook.",
+    "caps": [
+     "THEN A *ROOK*"
+    ],
+    "to": 26,
+    "gap": 0.3,
+    "from": 0,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "happy"
+    }
+   },
+   {
+    "say": "Then, his queen.",
+    "caps": [
+     "THEN...",
+     "HIS *QUEEN*"
+    ],
+    "to": 32,
+    "gap": 0.3,
+    "mark": {
+     "ply": 31,
+     "text": "!!"
+    },
+    "from": 0,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "shock"
+    }
+   },
+   {
+    "say": "All he has left is one rook and one bishop. So how does he win right now?",
+    "caps": [
+     "ALL HE HAS LEFT",
+     "*1 ROOK, 1 BISHOP*",
+     "SO HOW DOES HE",
+     "*WIN RIGHT NOW?*"
+    ],
+    "to": 32,
+    "gap": 0.1,
+    "zoom": {
+     "king": "b",
+     "to": 1.2
+    },
+    "face": {
+     "w": "smug",
+     "b": "sweat"
+    }
+   }
+  ],
+  "pin": "Rook to d8. Checkmate, with the only two pieces he had left.",
+  "speed": 1.17
+ },
+ {
+  "slug": "one-move-quit",
+  "title": "The World Champion Quit After One Move",
+  "label": "Online rapid, September 2022",
+  "theme": "ice",
+  "music": "dark-beat",
+  "start": 0,
+  "flip": true,
+  "hit_ply": 3,
+  "topple": {
+   "piece": "k",
+   "line": 2,
+   "delay": 0.1
+  },
+  "pgn": "1. d4 Nf6 2. c4",
+  "lines": [
+   {
+    "say": "The best player in the world is playing black.",
+    "caps": [
+     "THE *BEST PLAYER*",
+     "IN THE WORLD",
+     "IS PLAYING *BLACK*"
+    ],
+    "to": 1,
+    "gap": 0.25,
+    "face": {
+     "w": "think",
+     "b": "think",
+     "focus": "b"
+    }
+   },
+   {
+    "say": "He makes one move.",
+    "caps": [
+     "HE MAKES",
+     "*ONE MOVE*"
+    ],
+    "to": 3,
+    "gap": 0.3,
+    "from": 0.15,
+    "until": 1.0,
+    "face": {
+     "w": "think",
+     "b": "angry"
+    },
+    "arrow": "f6",
+    "at": 0.7
+   },
+   {
+    "say": "Then he resigns, and turns off his camera.",
+    "caps": [
+     "THEN HE *RESIGNS*",
+     "AND TURNS OFF",
+     "HIS *CAMERA*"
+    ],
+    "to": 3,
+    "gap": 0.3,
+    "face": {
+     "w": "shock",
+     "b": "angry"
+    },
+    "tag": "RESIGNS"
+   },
+   {
+    "say": "No blunder. No explanation.",
+    "caps": [
+     "*NO* BLUNDER",
+     "*NO* EXPLANATION"
+    ],
+    "to": 3,
+    "gap": 0.3,
+    "face": {
+     "w": "shock",
+     "b": "angry",
+     "focus": "b"
+    }
+   },
+   {
+    "say": "Two weeks earlier, he had lost to the same opponent.",
+    "caps": [
+     "*TWO WEEKS* EARLIER",
+     "HE HAD LOST TO",
+     "THE *SAME OPPONENT*"
+    ],
+    "to": 3,
+    "gap": 0.25,
+    "face": {
+     "w": "happy",
+     "b": "angry"
+    },
+    "tag": "2 WEEKS AGO"
+   },
+   {
+    "say": "Who was he refusing to play?",
+    "caps": [
+     "WHO WAS HE",
+     "*REFUSING* TO PLAY?"
+    ],
+    "to": 3,
+    "gap": 0.1,
+    "face": {
+     "w": "sweat",
+     "b": "angry"
+    }
+   }
+  ],
+  "pin": "Magnus Carlsen vs Hans Niemann. Carlsen later accused him of cheating; Niemann denied cheating over the board.",
+  "speed": 1.28
+ },
+ {
+  "slug": "thirteen",
+  "title": "A 13 Year Old Let Him Take The Queen",
+  "label": "New York, October 1956",
+  "theme": "green",
+  "music": "cinematic",
+  "start": 33,
+  "flip": true,
+  "hit_ply": 34,
+  "pgn": "1. Nf3 Nf6 2. c4 g6 3. Nc3 Bg7 4. d4 O-O 5. Bf4 d5 6. Qb3 dxc4 7. Qxc4 c6 8. e4 Nbd7 9. Rd1 Nb6 10. Qc5 Bg4 11. Bg5 Na4 12. Qa3 Nxc3 13. bxc3 Nxe4 14. Bxe7 Qb6 15. Bc4 Nxc3 16. Bc5 Rfe8+ 17. Kf1 Be6 18. Bxb6 Bxc4+ 19. Kg1 Ne2+ 20. Kf1 Nxd4+ 21. Kg1 Ne2+ 22. Kf1 Nc3+ 23. Kg1 axb6 24. Qb4 Ra4 25. Qxb6 Nxd1 26. h3 Rxa2 27. Kh2 Nxf2 28. Re1 Rxe1 29. Qd8+ Bf8 30. Nxe1 Bd5 31. Nf3 Ne4 32. Qb8 b5 33. h4 h5 34. Ne5 Kg7 35. Kg1 Bc5+ 36. Kf1 Ng3+ 37. Ke1 Bb4+ 38. Kd1 Bb3+ 39. Kc1 Ne2+ 40. Kb1 Nc3+ 41. Kc1 Rc2#",
+  "lines": [
+   {
+    "say": "The player with the black pieces is thirteen years old.",
+    "caps": [
+     "THE PLAYER WITH",
+     "THE BLACK PIECES",
+     "IS *13 YEARS OLD*"
+    ],
+    "to": 33,
+    "gap": 0.25,
+    "face": {
+     "w": "think",
+     "b": "happy",
+     "focus": "b"
+    },
+    "tag": "13 YEARS OLD",
+    "at": 1.2
+   },
+   {
+    "say": "His queen is under attack. He ignores it.",
+    "caps": [
+     "HIS *QUEEN* IS",
+     "UNDER ATTACK",
+     "HE *IGNORES IT*"
+    ],
+    "to": 34,
+    "gap": 0.3,
+    "mark": {
+     "ply": 34,
+     "text": "!!"
+    },
+    "from": 0.72,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "think"
+    },
+    "circle": "b6"
+   },
+   {
+    "say": "White takes the queen.",
+    "caps": [
+     "WHITE *TAKES*",
+     "THE QUEEN"
+    ],
+    "to": 35,
+    "gap": 0.3,
+    "face": {
+     "w": "happy",
+     "b": "smug"
+    }
+   },
+   {
+    "say": "Then the checks start, and they don't stop.",
+    "caps": [
+     "THEN THE *CHECKS*",
+     "START",
+     "AND THEY",
+     "*DON'T STOP*"
+    ],
+    "to": 46,
+    "gap": 0.3,
+    "from": 0.0,
+    "until": 1.0,
+    "face": {
+     "w": "shock",
+     "b": "smug"
+    }
+   },
+   {
+    "say": "Eighteen moves later, it was checkmate.",
+    "caps": [
+     "*18 MOVES* LATER",
+     "IT WAS *CHECKMATE*"
+    ],
+    "to": 82,
+    "gap": 0.3,
+    "from": 0.0,
+    "until": 0.95,
+    "face": {
+     "w": "sad",
+     "b": "happy"
+    }
+   },
+   {
+    "say": "Who was the kid?",
+    "caps": [
+     "WHO WAS",
+     "*THE KID?*"
+    ],
+    "to": 82,
+    "gap": 0.1,
+    "face": {
+     "w": "dead",
+     "b": "happy"
+    }
+   }
+  ],
+  "pin": "Bobby Fischer. They call it the Game of the Century.",
+  "speed": 1.17
+ },
+ {
+  "slug": "deep-blue",
+  "title": "The Move A Computer Should Never Play",
+  "label": "New York, May 11, 1997",
+  "theme": "steel",
+  "music": "dark-beat",
+  "start": 14,
+  "hit_ply": 15,
+  "topple": {
+   "piece": "k",
+   "line": 3,
+   "delay": 0.9
+  },
+  "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Ng5 Ngf6 6. Bd3 e6 7. N1f3 h6 8. Nxe6 Qe7 9. O-O fxe6 10. Bg6+ Kd8 11. Bf4 b5 12. a4 Bb7 13. Re1 Nd5 14. Bg3 Kc8 15. axb5 cxb5 16. Qd3 Bc6 17. Bf5 exf5 18. Rxe7 Bxe7 19. c4",
+  "lines": [
+   {
+    "say": "The world champion set a trap for a computer.",
+    "caps": [
+     "THE *WORLD CHAMPION*",
+     "SET A TRAP FOR",
+     "A *COMPUTER*"
+    ],
+    "to": 14,
+    "gap": 0.25,
+    "face": {
+     "w": "think",
+     "b": "smug"
+    },
+    "circle": "g5"
+   },
+   {
+    "say": "He thought a machine would never give away a knight.",
+    "caps": [
+     "HE THOUGHT A MACHINE",
+     "WOULD *NEVER*",
+     "GIVE AWAY A *KNIGHT*"
+    ],
+    "to": 14,
+    "gap": 0.25,
+    "face": {
+     "w": "think",
+     "b": "smug",
+     "focus": "b"
+    }
+   },
+   {
+    "say": "It gave away the knight.",
+    "caps": [
+     "IT *GAVE AWAY*",
+     "THE KNIGHT"
+    ],
+    "to": 18,
+    "gap": 0.3,
+    "mark": {
+     "ply": 15,
+     "text": "!!"
+    },
+    "from": 0.15,
+    "until": 1.6,
+    "face": {
+     "w": "smug",
+     "b": "shock"
+    }
+   },
+   {
+    "say": "He resigned on move nineteen.",
+    "caps": [
+     "HE *RESIGNED*",
+     "ON MOVE *19*"
+    ],
+    "to": 37,
+    "gap": 0.3,
+    "from": 0,
+    "until": 0.8,
+    "face": {
+     "w": "smug",
+     "b": "dead"
+    },
+    "tag": "19 MOVES",
+    "at": 0.8
+   },
+   {
+    "say": "But the computer didn't think of that move by itself.",
+    "caps": [
+     "BUT THE COMPUTER",
+     "DIDN'T THINK OF",
+     "THAT MOVE *BY ITSELF*"
+    ],
+    "to": 37,
+    "gap": 0.25,
+    "face": {
+     "w": "think",
+     "b": "angry"
+    }
+   },
+   {
+    "say": "So how did it know?",
+    "caps": [
+     "SO *HOW*",
+     "DID IT KNOW?"
+    ],
+    "to": 37,
+    "gap": 0.1,
+    "face": {
+     "w": "smug",
+     "b": "angry"
+    }
+   }
+  ],
+  "pin": "Deep Blue's team had added that line to its opening book, reportedly that same day. Kasparov lost the match.",
+  "speed": 1.17
+ },
+ {
+  "slug": "immortal",
+  "title": "He Gave Away Everything And Still Won",
+  "label": "Anderssen vs Kieseritzky, London 1851",
+  "theme": "wood",
+  "music": "cinematic",
+  "start": 34,
+  "hit_ply": 43,
+  "pgn": "1. e4 e5 2. f4 exf4 3. Bc4 Qh4+ 4. Kf1 b5 5. Bxb5 Nf6 6. Nf3 Qh6 7. d3 Nh5 8. Nh4 Qg5 9. Nf5 c6 10. g4 Nf6 11. Rg1 cxb5 12. h4 Qg6 13. h5 Qg5 14. Qf3 Ng8 15. Bxf4 Qf6 16. Nc3 Bc5 17. Nd5 Qxb2 18. Bd6 Bxg1 19. e5 Qxa1+ 20. Ke2 Na6 21. Nxg7+ Kd8 22. Qf6+ Nxf6 23. Be7#",
+  "lines": [
+   {
+    "say": "White is about to give away almost everything.",
+    "caps": [
+     "WHITE IS ABOUT TO",
+     "GIVE AWAY",
+     "*ALMOST EVERYTHING*"
+    ],
+    "to": 34,
+    "gap": 0.25,
+    "face": {
+     "w": "happy",
+     "b": "think"
+    }
+   },
+   {
+    "say": "One rook.",
+    "caps": [
+     "*ONE* ROOK"
+    ],
+    "to": 36,
+    "gap": 0.15,
+    "from": 0,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "happy"
+    }
+   },
+   {
+    "say": "The other rook. With check.",
+    "caps": [
+     "THE *OTHER* ROOK",
+     "WITH *CHECK*"
+    ],
+    "to": 38,
+    "gap": 0.2,
+    "from": 0,
+    "until": 0.9,
+    "face": {
+     "w": "smug",
+     "b": "happy"
+    }
+   },
+   {
+    "say": "Now, he throws in the queen.",
+    "caps": [
+     "NOW HE THROWS IN",
+     "THE *QUEEN*"
+    ],
+    "to": 44,
+    "gap": 0.3,
+    "mark": {
+     "ply": 43,
+     "text": "!!"
+    },
+    "from": 0,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "shock"
+    }
+   },
+   {
+    "say": "Black still has his queen, both rooks, everything.",
+    "caps": [
+     "BLACK STILL HAS",
+     "HIS *QUEEN*",
+     "*BOTH ROOKS*",
+     "*EVERYTHING*"
+    ],
+    "to": 44,
+    "gap": 0.3,
+    "face": {
+     "w": "smug",
+     "b": "happy",
+     "focus": "b"
+    },
+    "circle": "a1"
+   },
+   {
+    "say": "And he's about to lose. Do you see it?",
+    "caps": [
+     "AND HE'S ABOUT",
+     "TO *LOSE*",
+     "DO YOU *SEE IT?*"
+    ],
+    "to": 44,
+    "gap": 0.1,
+    "zoom": {
+     "king": "b",
+     "to": 1.2
+    },
+    "face": {
+     "w": "smug",
+     "b": "sweat"
+    }
+   }
+  ],
+  "pin": "Bishop to e7, checkmate. This is the Immortal Game.",
+  "speed": 1.28
+ },
+ {
+  "slug": "king-walk",
+  "title": "Why Is His King Walking Into The Attack?",
+  "label": "Short vs Timman, Tilburg 1991",
+  "theme": "green",
+  "music": "heist",
+  "start": 60,
+  "hit_ply": 67,
+  "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. Nf3 g6 5. Bc4 Nb6 6. Bb3 Bg7 7. Qe2 Nc6 8. O-O O-O 9. h3 a5 10. a4 dxe5 11. dxe5 Nd4 12. Nxd4 Qxd4 13. Re1 e6 14. Nd2 Nd5 15. Nf3 Qc5 16. Qe4 Qb4 17. Bc4 Nb6 18. b3 Nxc4 19. bxc4 Re8 20. Rd1 Qc5 21. Qh4 b6 22. Be3 Qc6 23. Bh6 Bh8 24. Rd8 Bb7 25. Rad1 Bg7 26. R8d7 Rf8 27. Bxg7 Kxg7 28. R1d4 Rae8 29. Qf6+ Kg8 30. h4 h5 31. Kh2 Rc8 32. Kg3 Rce8 33. Kf4 Bc8 34. Kg5",
+  "lines": [
+   {
+    "say": "Rule number one. Keep your king safe.",
+    "caps": [
+     "RULE *NUMBER ONE*",
+     "KEEP YOUR *KING SAFE*"
+    ],
+    "to": 60,
+    "gap": 0.3,
+    "zoom": {
+     "king": "w",
+     "to": 1.3
+    },
+    "face": {
+     "w": "think",
+     "b": "think",
+     "focus": "w"
+    }
+   },
+   {
+    "say": "This grandmaster just started walking.",
+    "caps": [
+     "THIS GRANDMASTER",
+     "JUST STARTED",
+     "*WALKING*"
+    ],
+    "to": 62,
+    "gap": 0.2,
+    "face": {
+     "w": "smug",
+     "b": "think"
+    }
+   },
+   {
+    "say": "Up the board. With the queens still on.",
+    "caps": [
+     "*UP* THE BOARD",
+     "WITH THE *QUEENS*",
+     "STILL ON"
+    ],
+    "to": 64,
+    "gap": 0.25,
+    "face": {
+     "w": "smug",
+     "b": "shock"
+    }
+   },
+   {
+    "say": "Straight at the enemy king.",
+    "caps": [
+     "*STRAIGHT* AT",
+     "THE ENEMY KING"
+    ],
+    "to": 67,
+    "gap": 0.3,
+    "mark": {
+     "ply": 67,
+     "text": "!!"
+    },
+    "from": 0,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "shock",
+     "focus": "b"
+    }
+   },
+   {
+    "say": "And his opponent, one of the best in the world, resigned.",
+    "caps": [
+     "AND HIS OPPONENT",
+     "ONE OF THE BEST",
+     "IN THE WORLD",
+     "*RESIGNED*"
+    ],
+    "to": 67,
+    "gap": 0.3,
+    "face": {
+     "w": "smug",
+     "b": "dead"
+    },
+    "tag": "RESIGNED",
+    "at": 1.7
+   },
+   {
+    "say": "Where was the king going?",
+    "caps": [
+     "*WHERE* WAS",
+     "THE KING GOING?"
+    ],
+    "to": 67,
+    "gap": 0.1,
+    "face": {
+     "w": "smug",
+     "b": "think"
+    },
+    "circle": "wk"
+   }
+  ],
+  "pin": "To h6, so the queen could checkmate on g7.",
+  "speed": 1.28
+ },
+ {
+  "slug": "kasparov-topalov",
+  "title": "If You Take This Rook, You Lose",
+  "label": "Kasparov vs Topalov, Wijk aan Zee 1999",
+  "theme": "violet",
+  "music": "dark-beat",
+  "start": 46,
+  "hit_ply": 47,
+  "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 Bg7 5. Qd2 c6 6. f3 b5 7. Nge2 Nbd7 8. Bh6 Bxh6 9. Qxh6 Bb7 10. a3 e5 11. O-O-O Qe7 12. Kb1 a6 13. Nc1 O-O-O 14. Nb3 exd4 15. Rxd4 c5 16. Rd1 Nb6 17. g3 Kb8 18. Na5 Ba8 19. Bh3 d5 20. Qf4+ Ka7 21. Rhe1 d4 22. Nd5 Nbxd5 23. exd5 Qd6 24. Rxd4 cxd4 25. Re7+ Kb6 26. Qxd4+ Kxa5 27. b4+ Ka4 28. Qc3 Qxd5 29. Ra7 Bb7 30. Rxb7 Qc4 31. Qxf6 Kxa3 32. Qxa6+ Kxb4 33. c3+ Kxc3 34. Qa1+ Kd2 35. Qb2+ Kd1 36. Bf1 Rd2 37. Rd7 Rxd7 38. Bxc4 bxc4 39. Qxh8 Rd3 40. Qa8 c3 41. Qa4+ Ke1 42. f4 f5 43. Kc1 Rd2 44. Qa7",
+  "lines": [
+   {
+    "say": "If you take this rook, your king is never coming home.",
+    "caps": [
+     "IF YOU *TAKE*",
+     "THIS *ROOK*",
+     "YOUR KING",
+     "*NEVER COMES BACK*"
+    ],
+    "to": 47,
+    "gap": 0.3,
+    "mark": {
+     "ply": 47,
+     "text": "!!"
+    },
+    "from": 0.1,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "think"
+    }
+   },
+   {
+    "say": "He took it.",
+    "caps": [
+     "HE *TOOK IT*"
+    ],
+    "to": 48,
+    "gap": 0.3,
+    "face": {
+     "w": "smug",
+     "b": "happy"
+    }
+   },
+   {
+    "say": "Kasparov offers the other one.",
+    "caps": [
+     "KASPAROV OFFERS",
+     "THE *OTHER ONE*"
+    ],
+    "to": 50,
+    "gap": 0.2,
+    "face": {
+     "w": "smug",
+     "b": "sweat"
+    }
+   },
+   {
+    "say": "And drags the king out of his house.",
+    "caps": [
+     "AND *DRAGS* THE KING",
+     "OUT OF HIS HOUSE"
+    ],
+    "to": 54,
+    "gap": 0.2,
+    "zoom": {
+     "king": "b",
+     "to": 1.35
+    },
+    "face": {
+     "w": "happy",
+     "b": "shock",
+     "focus": "b"
+    }
+   },
+   {
+    "say": "Across the whole board. To the very last row.",
+    "caps": [
+     "*ACROSS* THE",
+     "WHOLE BOARD",
+     "TO THE VERY",
+     "*LAST ROW*"
+    ],
+    "to": 70,
+    "gap": 0.3,
+    "from": 0,
+    "until": 0.95,
+    "face": {
+     "w": "happy",
+     "b": "sad"
+    }
+   },
+   {
+    "say": "Now one quiet bishop move wins. Which one?",
+    "caps": [
+     "NOW ONE *QUIET*",
+     "BISHOP MOVE WINS",
+     "*WHICH ONE?*"
+    ],
+    "to": 70,
+    "gap": 0.1,
+    "face": {
+     "w": "smug",
+     "b": "sweat"
+    },
+    "circle": "bk"
+   }
+  ],
+  "pin": "Bishop to f1. Black resigned eight moves later.",
+  "speed": 1.28
+ },
+ {
+  "slug": "free-queen",
+  "title": "Never Take This Free Queen",
+  "label": "Legal's Mate, a trap from the 1700s",
+  "theme": "ice",
+  "music": "heist",
+  "start": 8,
+  "hit_ply": 9,
+  "pgn": "1. e4 e5 2. Bc4 d6 3. Nf3 Bg4 4. Nc3 g6 5. Nxe5 Bxd1 6. Bxf7+ Ke7 7. Nd5#",
+  "lines": [
+   {
+    "say": "White just left his queen hanging. For free.",
+    "caps": [
+     "WHITE JUST LEFT",
+     "HIS *QUEEN* HANGING",
+     "FOR *FREE*"
+    ],
+    "to": 9,
+    "gap": 0.3,
+    "mark": {
+     "ply": 9,
+     "text": "!?"
+    },
+    "from": 0.1,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "shock"
+    },
+    "arrow": "d1",
+    "at": 1.0
+   },
+   {
+    "say": "Would you take it?",
+    "caps": [
+     "WOULD *YOU*",
+     "TAKE IT?"
+    ],
+    "to": 9,
+    "gap": 0.3,
+    "face": {
+     "w": "smug",
+     "b": "think",
+     "focus": "b"
+    },
+    "circle": "d1",
+    "tag": "FREE?"
+   },
+   {
+    "say": "Black did.",
+    "caps": [
+     "BLACK *DID*"
+    ],
+    "to": 10,
+    "gap": 0.3,
+    "face": {
+     "w": "smug",
+     "b": "happy"
+    }
+   },
+   {
+    "say": "Check.",
+    "caps": [
+     "*CHECK*"
+    ],
+    "to": 11,
+    "gap": 0.3,
+    "from": 0,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "shock"
+    }
+   },
+   {
+    "say": "The king has exactly one square.",
+    "caps": [
+     "THE KING HAS",
+     "EXACTLY *ONE SQUARE*"
+    ],
+    "to": 12,
+    "gap": 0.3,
+    "face": {
+     "w": "smug",
+     "b": "sweat"
+    },
+    "circle": "bk"
+   },
+   {
+    "say": "One more move ends the game. Do you see it?",
+    "caps": [
+     "*ONE MORE MOVE*",
+     "ENDS THE GAME",
+     "DO YOU *SEE IT?*"
+    ],
+    "to": 12,
+    "gap": 0.1,
+    "zoom": {
+     "king": "b",
+     "to": 1.2
+    },
+    "face": {
+     "w": "smug",
+     "b": "sad"
+    }
+   }
+  ],
+  "pin": "Knight to d5, checkmate on move seven.",
+  "speed": 1.28
+ },
+ {
+  "slug": "eleven-moves",
+  "title": "He Lost In Eleven Moves",
+  "label": "Reti vs Tartakower, Vienna 1910",
+  "theme": "steel",
+  "music": "cinematic",
+  "start": 16,
+  "hit_ply": 17,
+  "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Qd3 e5 6. dxe5 Qa5+ 7. Bd2 Qxe5 8. O-O-O Nxe4 9. Qd8+ Kxd8 10. Bg5+ Kc7 11. Bd8#",
+  "lines": [
+   {
+    "say": "Black just grabbed a knight. It looks great.",
+    "caps": [
+     "BLACK JUST *GRABBED*",
+     "A *KNIGHT*",
+     "IT LOOKS GREAT"
+    ],
+    "to": 16,
+    "gap": 0.25,
+    "face": {
+     "w": "think",
+     "b": "happy",
+     "focus": "b"
+    },
+    "circle": "e4"
+   },
+   {
+    "say": "White puts his queen right next to the king.",
+    "caps": [
+     "WHITE PUTS HIS",
+     "*QUEEN*",
+     "RIGHT NEXT TO",
+     "*THE KING*"
+    ],
+    "to": 17,
+    "gap": 0.3,
+    "mark": {
+     "ply": 17,
+     "text": "!!"
+    },
+    "from": 0.25,
+    "until": 1.0,
+    "face": {
+     "w": "smug",
+     "b": "shock"
+    }
+   },
+   {
+    "say": "He has to take it.",
+    "caps": [
+     "HE *HAS* TO",
+     "TAKE IT"
+    ],
+    "to": 18,
+    "gap": 0.3,
+    "face": {
+     "w": "smug",
+     "b": "sweat",
+     "focus": "b"
+    },
+    "tag": "FORCED"
+   },
+   {
+    "say": "Double check. From two pieces at once.",
+    "caps": [
+     "*DOUBLE CHECK*",
+     "FROM *TWO PIECES*",
+     "AT ONCE"
+    ],
+    "to": 19,
+    "gap": 0.3,
+    "from": 0,
+    "until": 1.0,
+    "face": {
+     "w": "happy",
+     "b": "shock"
+    }
+   },
+   {
+    "say": "The king has two squares to run to.",
+    "caps": [
+     "THE KING HAS",
+     "*TWO SQUARES*",
+     "TO RUN TO"
+    ],
+    "to": 19,
+    "gap": 0.3,
+    "zoom": {
+     "king": "b",
+     "to": 1.25
+    },
+    "face": {
+     "w": "smug",
+     "b": "sweat"
+    }
+   },
+   {
+    "say": "Which one saves him?",
+    "caps": [
+     "*WHICH ONE*",
+     "SAVES HIM?"
+    ],
+    "to": 19,
+    "gap": 0.1,
+    "face": {
+     "w": "smug",
+     "b": "sad"
+    },
+    "circle": "bk"
+   }
+  ],
+  "pin": "Neither. Both are checkmate on the next move.",
+  "speed": 1.28
+ },
+ {
+  "slug": "one-move-quit-long",
+  "title": "He Quit After One Move. Then It Backfired.",
+  "label": "Carlsen vs Niemann, 2022",
+  "theme": "ice",
+  "music": "dark-beat",
+  "start": 0,
+  "flip": true,
+  "hit_ply": 3,
+  "topple": {
+   "piece": "k",
+   "line": 2,
+   "delay": 0
+  },
+  "pgn": "1. d4 Nf6 2. c4",
+  "lines": [
+   {
+    "say": "The best chess player in the world is about to quit after one move.",
+    "caps": [
+     "THE BEST CHESS PLAYER IN THE WORLD IS ABOUT TO QUIT AFTER ONE MOVE."
+    ],
+    "to": 1,
+    "gap": 0.12,
+    "face": {
+     "w": "think",
+     "b": "think",
+     "focus": "b"
+    },
+    "tag": "WORLD NO. 1",
+    "at": 0.6
+   },
+   {
+    "say": "He moves his knight.",
+    "caps": [
+     "HE MOVES HIS KNIGHT."
+    ],
+    "to": 3,
+    "gap": 0.15,
+    "face": {
+     "w": "think",
+     "b": "angry"
+    },
+    "arrow": "f6",
+    "at": 0.75,
+    "from": 0.1,
+    "until": 1.1
+   },
+   {
+    "say": "Then he resigns, and his camera goes black.",
+    "caps": [
+     "THEN HE RESIGNS, AND HIS CAMERA GOES BLACK."
+    ],
+    "to": 3,
+    "gap": 0.2,
+    "face": {
+     "w": "shock",
+     "b": "angry"
+    },
+    "scene": {
+     "bg": [
+      "#173a68",
+      "#0a1428"
+     ],
+     "items": [
+      {
+       "icon": "laptop",
+       "x": 540,
+       "y": 560,
+       "s": 980,
+       "fx": "fade",
+       "in": 0
+      },
+      {
+       "king": "b",
+       "mood": "angry",
+       "x": 540,
+       "y": 400,
+       "s": 330,
+       "fx": "fade",
+       "in": 0,
+       "out": 1.55
+      },
+      {
+       "text": "RESIGNED",
+       "x": 540,
+       "y": 400,
+       "s": 84,
+       "fx": "stamp",
+       "in": 1.55,
+       "color": "#ff4050"
+      },
+      {
+       "icon": "video-camera",
+       "x": 850,
+       "y": 850,
+       "s": 300,
+       "fx": "right",
+       "in": 0.7
+      },
+      {
+       "icon": "cross-mark",
+       "x": 850,
+       "y": 850,
+       "s": 260,
+       "fx": "stamp",
+       "in": 1.6
+      }
+     ]
+    }
+   },
+   {
+    "say": "The commentators can't believe it.",
+    "caps": [
+     "THE COMMENTATORS CAN'T BELIEVE IT."
+    ],
+    "to": 3,
+    "gap": 0.2,
+    "face": {
+     "w": "shock",
+     "b": "angry"
+    },
+    "scene": {
+     "bg": [
+      "#5a1230",
+      "#1c0612"
+     ],
+     "items": [
+      {
+       "icon": "face-screaming-in-fear",
+       "x": 300,
+       "y": 520,
+       "s": 440,
+       "fx": "shake",
+       "in": 0
+      },
+      {
+       "icon": "exploding-head",
+       "x": 780,
+       "y": 520,
+       "s": 440,
+       "fx": "shake",
+       "in": 0.25
+      },
+      {
+       "icon": "studio-microphone",
+       "x": 540,
+       "y": 850,
+       "s": 300,
+       "fx": "drop",
+       "in": 0.45
+      },
+      {
+       "text": "WHAT?!",
+       "x": 540,
+       "y": 190,
+       "s": 170,
+       "fx": "stamp",
+       "in": 0.6,
+       "color": "#ffe800",
+       "rot": 6
+      }
+     ]
+    }
+   },
+   {
+    "say": "Two weeks earlier, a teenager had ended his fifty three game unbeaten streak.",
+    "caps": [
+     "TWO WEEKS EARLIER, A TEENAGER HAD ENDED HIS FIFTY THREE GAME UNBEATEN STREAK."
+    ],
+    "to": 3,
+    "gap": 0.2,
+    "face": {
+     "w": "happy",
+     "b": "sad"
+    },
+    "scene": {
+     "bg": [
+      "#6a3a10",
+      "#1c0e04"
+     ],
+     "items": [
+      {
+       "icon": "spiral-calendar",
+       "x": 540,
+       "y": 440,
+       "s": 560,
+       "fx": "drop",
+       "in": 0,
+       "out": 1.0
+      },
+      {
+       "text": "2 WEEKS EARLIER",
+       "x": 540,
+       "y": 850,
+       "s": 92,
+       "fx": "pop",
+       "in": 0.15,
+       "out": 1.0,
+       "color": "#ffe800"
+      },
+      {
+       "icon": "fire",
+       "x": 540,
+       "y": 400,
+       "s": 700,
+       "fx": "pulse",
+       "in": 1.05,
+       "out": 2.95
+      },
+      {
+       "count": [
+        53,
+        53
+       ],
+       "x": 540,
+       "y": 520,
+       "s": 300,
+       "fx": "pop",
+       "color": "#ffffff",
+       "in": 1.15,
+       "out": 2.95
+      },
+      {
+       "text": "GAMES UNBEATEN",
+       "x": 540,
+       "y": 890,
+       "s": 92,
+       "fx": "pop",
+       "in": 1.3,
+       "color": "#ffe800",
+       "out": 2.95
+      },
+      {
+       "icon": "broken-heart",
+       "x": 540,
+       "y": 400,
+       "s": 560,
+       "fx": "shake",
+       "in": 2.95
+      },
+      {
+       "text": "STREAK OVER",
+       "x": 540,
+       "y": 850,
+       "s": 120,
+       "fx": "stamp",
+       "in": 3.0,
+       "color": "#ff4050"
+      }
+     ]
+    }
+   },
+   {
+    "say": "He quit that tournament, and accused the teenager of cheating.",
+    "caps": [
+     "HE QUIT THAT TOURNAMENT, AND ACCUSED THE TEENAGER OF CHEATING."
+    ],
+    "to": 3,
+    "gap": 0.2,
+    "face": {
+     "w": "shock",
+     "b": "angry"
+    },
+    "scene": {
+     "bg": [
+      "#1d4a3c",
+      "#08170f"
+     ],
+     "items": [
+      {
+       "icon": "door",
+       "x": 800,
+       "y": 520,
+       "s": 760,
+       "fx": "fade",
+       "in": 0,
+       "out": 1.35
+      },
+      {
+       "icon": "trophy",
+       "x": 220,
+       "y": 330,
+       "s": 300,
+       "fx": "drop",
+       "in": 0.1,
+       "out": 1.35
+      },
+      {
+       "icon": "person-walking",
+       "x": 120,
+       "y": 640,
+       "s": 430,
+       "fx": "walk",
+       "in": 0.2,
+       "vx": 230,
+       "out": 1.35
+      },
+      {
+       "icon": "luggage",
+       "x": 20,
+       "y": 740,
+       "s": 230,
+       "fx": "walk",
+       "in": 0.2,
+       "vx": 230,
+       "out": 1.35
+      },
+      {
+       "icon": "newspaper",
+       "x": 540,
+       "y": 470,
+       "s": 840,
+       "fx": "pop",
+       "in": 1.35,
+       "rot": -5
+      },
+      {
+       "icon": "police-car-light",
+       "x": 220,
+       "y": 840,
+       "s": 280,
+       "fx": "shake",
+       "in": 1.85
+      },
+      {
+       "icon": "robot",
+       "x": 860,
+       "y": 820,
+       "s": 320,
+       "fx": "pop",
+       "in": 2.15
+      },
+      {
+       "text": "CHEATING?",
+       "x": 540,
+       "y": 480,
+       "s": 140,
+       "fx": "stamp",
+       "in": 2.35,
+       "color": "#ff2038",
+       "box": "#fff4f4",
+       "rot": 8
+      }
+     ]
+    }
+   },
+   {
+    "say": "The teenager admitted cheating online, but never in person.",
+    "caps": [
+     "THE TEENAGER ADMITTED CHEATING ONLINE, BUT NEVER IN PERSON."
+    ],
+    "to": 3,
+    "gap": 0.25,
+    "face": {
+     "w": "sweat",
+     "b": "smug"
+    },
+    "scene": {
+     "bg": [
+      "#3b2470",
+      "#120a28"
+     ],
+     "items": [
+      {
+       "icon": "laptop",
+       "x": 540,
+       "y": 480,
+       "s": 800,
+       "fx": "pop",
+       "in": 0,
+       "out": 2.0
+      },
+      {
+       "king": "w",
+       "mood": "sweat",
+       "x": 540,
+       "y": 360,
+       "s": 260,
+       "fx": "fade",
+       "in": 0.15,
+       "out": 2.0
+      },
+      {
+       "text": "ONLINE",
+       "x": 540,
+       "y": 900,
+       "s": 130,
+       "fx": "pop",
+       "in": 0.5,
+       "color": "#ffffff",
+       "out": 2.0
+      },
+      {
+       "text": "ADMITTED",
+       "x": 540,
+       "y": 480,
+       "s": 130,
+       "fx": "stamp",
+       "in": 0.9,
+       "color": "#ff4050",
+       "box": "outline",
+       "rot": -10,
+       "out": 2.0
+      },
+      {
+       "icon": "chess-pawn",
+       "x": 300,
+       "y": 470,
+       "s": 560,
+       "fx": "drop",
+       "in": 2.0
+      },
+      {
+       "icon": "chess-pawn",
+       "x": 780,
+       "y": 470,
+       "s": 560,
+       "fx": "drop",
+       "in": 2.12
+      },
+      {
+       "text": "IN PERSON",
+       "x": 540,
+       "y": 880,
+       "s": 130,
+       "fx": "pop",
+       "in": 2.3
+      },
+      {
+       "text": "DENIED",
+       "x": 540,
+       "y": 480,
+       "s": 190,
+       "fx": "stamp",
+       "in": 2.45,
+       "color": "#30e080",
+       "box": "outline",
+       "rot": -10
+      }
+     ]
+    }
+   },
+   {
+    "say": "Investigators found no evidence he cheated in that game.",
+    "caps": [
+     "INVESTIGATORS FOUND NO EVIDENCE HE CHEATED IN THAT GAME."
+    ],
+    "to": 3,
+    "gap": 0.3,
+    "face": {
+     "w": "happy",
+     "b": "shock"
+    },
+    "scene": {
+     "bg": [
+      "#1d4a3c",
+      "#08170f"
+     ],
+     "items": [
+      {
+       "icon": "card-index-dividers",
+       "x": 340,
+       "y": 620,
+       "s": 560,
+       "fx": "left",
+       "in": 0,
+       "out": 1.0
+      },
+      {
+       "icon": "detective",
+       "x": 780,
+       "y": 560,
+       "s": 620,
+       "fx": "right",
+       "in": 0.2,
+       "out": 1.0
+      },
+      {
+       "icon": "magnifying-glass-tilted-left",
+       "x": 420,
+       "y": 420,
+       "s": 360,
+       "fx": "shake",
+       "in": 0.7,
+       "out": 1.0
+      },
+      {
+       "icon": "open-file-folder",
+       "x": 540,
+       "y": 470,
+       "s": 780,
+       "fx": "pop",
+       "in": 1.0
+      },
+      {
+       "icon": "spider-web",
+       "x": 540,
+       "y": 430,
+       "s": 330,
+       "fx": "fade",
+       "in": 1.4
+      },
+      {
+       "text": "NO EVIDENCE",
+       "x": 540,
+       "y": 850,
+       "s": 140,
+       "fx": "stamp",
+       "in": 1.75,
+       "color": "#30e080",
+       "box": "#062014",
+       "rot": -6
+      }
+     ]
+    }
+   },
+   {
+    "say": "And the champion got fined, for walking out of that tournament.",
+    "caps": [
+     "AND THE CHAMPION GOT FINED, FOR WALKING OUT OF THAT TOURNAMENT."
+    ],
+    "to": 3,
+    "gap": 0.3,
+    "face": {
+     "w": "smug",
+     "b": "shock"
+    },
+    "scene": {
+     "bg": [
+      "#5a1230",
+      "#1c0612"
+     ],
+     "items": [
+      {
+       "icon": "judge",
+       "x": 300,
+       "y": 520,
+       "s": 600,
+       "fx": "left",
+       "in": 0
+      },
+      {
+       "icon": "euro-banknote",
+       "x": 760,
+       "y": 470,
+       "s": 460,
+       "fx": "drop",
+       "in": 0.8
+      },
+      {
+       "icon": "money-with-wings",
+       "x": 850,
+       "y": 250,
+       "s": 260,
+       "fx": "shake",
+       "in": 1.2
+      },
+      {
+       "text": "\u20ac10,000 FINE",
+       "x": 540,
+       "y": 900,
+       "s": 130,
+       "fx": "stamp",
+       "in": 1.2,
+       "color": "#ffe800"
+      }
+     ]
+    }
+   },
+   {
+    "say": "But they called his suspicion reasonable.",
+    "caps": [
+     "BUT THEY CALLED HIS SUSPICION REASONABLE."
+    ],
+    "to": 3,
+    "gap": 0.35,
+    "face": {
+     "w": "think",
+     "b": "smug"
+    },
+    "scene": {
+     "bg": [
+      "#3b2470",
+      "#120a28"
+     ],
+     "items": [
+      {
+       "icon": "balance-scale",
+       "x": 540,
+       "y": 470,
+       "s": 820,
+       "fx": "pop",
+       "in": 0
+      },
+      {
+       "king": "w",
+       "mood": "think",
+       "x": 235,
+       "y": 560,
+       "s": 230,
+       "fx": "drop",
+       "in": 0.3
+      },
+      {
+       "king": "b",
+       "mood": "think",
+       "x": 845,
+       "y": 560,
+       "s": 230,
+       "fx": "drop",
+       "in": 0.4
+      },
+      {
+       "text": "SO WHO WAS RIGHT?",
+       "x": 540,
+       "y": 950,
+       "s": 80,
+       "fx": "pop",
+       "in": 1.2,
+       "color": "#ffe800"
+      }
+     ]
+    }
+   },
+   {
+    "say": "So, if you felt sure someone cheated you, but you couldn't prove it,",
+    "caps": [
+     "SO, IF YOU FELT SURE SOMEONE CHEATED YOU, BUT YOU COULDN'T PROVE IT,"
+    ],
+    "to": 3,
+    "gap": 0.2,
+    "face": {
+     "w": "think",
+     "b": "think"
+    },
+    "scene": {
+     "full": true,
+     "bg": [
+      "#1a1a22",
+      "#050508"
+     ],
+     "items": [
+      {
+       "king": "b",
+       "mood": "angry",
+       "x": 540,
+       "y": 1010,
+       "s": 560,
+       "fx": "fade",
+       "in": 0
+      },
+      {
+       "icon": "red-question-mark",
+       "x": 210,
+       "y": 900,
+       "s": 230,
+       "fx": "shake",
+       "in": 0.5
+      },
+      {
+       "icon": "red-question-mark",
+       "x": 870,
+       "y": 900,
+       "s": 230,
+       "fx": "shake",
+       "in": 0.7
+      },
+      {
+       "icon": "open-file-folder",
+       "x": 540,
+       "y": 1420,
+       "s": 330,
+       "fx": "drop",
+       "in": 1.7
+      },
+      {
+       "text": "NO PROOF",
+       "x": 540,
+       "y": 1610,
+       "s": 90,
+       "fx": "pop",
+       "in": 2.1,
+       "color": "#ff4050"
+      }
+     ]
+    }
+   },
+   {
+    "say": "would you stay and play?",
+    "caps": [
+     "WOULD YOU STAY AND PLAY?"
+    ],
+    "to": 3,
+    "gap": 0.8,
+    "face": {
+     "w": "think",
+     "b": "think"
+    },
+    "scene": {
+     "full": true,
+     "bg": [
+      "#1a1a22",
+      "#050508"
+     ],
+     "items": [
+      {
+       "icon": "chair",
+       "x": 290,
+       "y": 980,
+       "s": 440,
+       "fx": "left",
+       "in": 0
+      },
+      {
+       "text": "STAY",
+       "x": 270,
+       "y": 1270,
+       "s": 110,
+       "fx": "pop",
+       "in": 0.15,
+       "color": "#30e080"
+      },
+      {
+       "icon": "door",
+       "x": 790,
+       "y": 980,
+       "s": 440,
+       "fx": "right",
+       "in": 0.35
+      },
+      {
+       "text": "WALK AWAY",
+       "x": 800,
+       "y": 1270,
+       "s": 70,
+       "fx": "pop",
+       "in": 0.5,
+       "color": "#ff4050"
+      },
+      {
+       "text": "?",
+       "x": 540,
+       "y": 1500,
+       "s": 220,
+       "fx": "pulse",
+       "in": 0.9,
+       "color": "#ffe800"
+      }
+     ]
+    }
+   }
+  ],
+  "pin": "Would you stay and play, or walk away? (Niemann has always denied cheating over the board. They settled in 2023, and Carlsen said he'd play him again.)",
+  "speed": 1.28,
+  "sources": [
+   "https://www.fide.com/decision-on-the-magnus-carlsen-hans-niemann-case/",
+   "https://www.irishtimes.com/world/us/2023/08/29/magnus-carlsen-and-chess-prodigy-hans-niemann-settle-dispute-over-cheating-claims",
+   "https://www.npr.org/2022/09/21/1124082877/chess-cheating-scandal-niemann-carlsen"
+  ]
+ }
+]
