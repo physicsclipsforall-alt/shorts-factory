@@ -36,4 +36,7 @@ Make a Printify draft and show Graham the picture. Never publish to Etsy until h
 - Footage sites are allowed. Mixkit files download fine from `https://assets.mixkit.co/videos/ID/ID-1080.mp4` (ID = number at the end of the page link). Its web pages can answer 429, so check the license with WebFetch instead.
 - Wikimedia answered 429 (shared address) on Dec 30, even after its 10-minute wait. Try it once per run; if it says 429, stop and move on. Don't try to get around the limit.
 - Coast Guard clips are looked for first on the `clips` branch as `<slug>.webm` (public-domain or CC BY clips only, never Mixkit). `fetch` checks there by itself. If a clip is there, use that story.
-- DVIDS needs a login to download, so don't pull files from it.
+- DVIDS needs a login to download, so don't pull files from it. Graham downloads those himself, in batches.
+- `tools/twist-shorts/clip-list.json` lists 100 DVIDS rescues, best twists first. Graham's downloads keep their `DOD_...` name: match a clip to its story by that name. The hook there is only a lead: read the DVIDS page and a news report, and confirm how it ended before writing. Skip it if anyone died or a child can be identified.
+- Clip order each run: `clips` branch, then Graham's Drive folder (link not set yet), then Wikimedia once. Use one new clip a day. Credit "Video: U.S. Coast Guard" and don't imply the Coast Guard endorses the channel.
+- Saved on `clips` now: island-twice, cruise-overboard (both have scripts in stories.json).
