@@ -1,0 +1,10 @@
+kokoro-onnx
+sherpa-onnx
+soundfile
+pillow
+numpy
+matplotlib
+cairocffi
+cairosvg
+chess
+playwright

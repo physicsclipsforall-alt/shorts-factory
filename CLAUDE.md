@@ -11,6 +11,10 @@ Channels: Physics clipsforall (@physicsclipsforall), Chessclipsforall (@chesscli
 
 Post as **private** until Graham has approved public posting for that channel.
 
+Public posting approved for: none yet. (Add a channel here only when Graham says so himself.)
+
+Full daily instructions: `prompts/daily.md` (single channel: `prompts/physics.md`, `prompts/chess.md`, `prompts/coast-guard.md`).
+
 ## Tools
 - Physics: `tools/physics-shorts/scripts/physics_short.py` (simulated; no clips needed). Format: guess, wait, payoff. Objects must look clearly different.
 - Chess: `tools/chess-shorts` (animated, no clips) and `tools/chess-cinema/scripts/board.py` (live board on top, real clips and 3D below; the preferred look). Moves must pass python-chess.
