@@ -52,5 +52,59 @@
    }
   ],
   "etsy_public_sales": 0
+ },
+ {
+  "date": "2026-12-30",
+  "time": "16:40 ET",
+  "subscribers": {
+   "@physicsclipsforall": 0,
+   "@chessclipsforall": 0,
+   "@coastguardsaves": 3
+  },
+  "videos": [
+   {
+    "id": "L7SqXv8tsmY",
+    "views": 772,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "6A_sEXV5OgA",
+    "views": 86,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "nCp56fGhqxY",
+    "views": 73,
+    "likes": 3,
+    "comments": 0
+   },
+   {
+    "id": "vW8beDw-gbY",
+    "views": 1273,
+    "likes": 25,
+    "comments": 0
+   },
+   {
+    "id": "HRQe-nACA1w",
+    "views": 1166,
+    "likes": 6,
+    "comments": 0
+   },
+   {
+    "id": "ge1MlrxE_3E",
+    "views": 2220,
+    "likes": 16,
+    "comments": 1
+   },
+   {
+    "id": "J7JPMruUH_w",
+    "views": 741,
+    "likes": 7,
+    "comments": 0
+   }
+  ],
+  "etsy_public_sales": 0
  }
 ]
