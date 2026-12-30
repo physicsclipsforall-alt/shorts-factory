@@ -5,7 +5,7 @@ Make and post today's videos for my three YouTube Shorts channels: one CHESS, on
 - Install requirements.txt, then run `setup` for the tools (voice, transcriber, music). Work in a folder outside the repo.
 - Read posted.json, and use Zapier to read the latest uploads on all three channels. Never repeat a story, scheduled and private videos included.
 - If a channel already has a video published or scheduled for today, skip that channel today.
-- If a finished, unposted video for a channel is waiting on the `videos` branch, post that instead of making a new one, but only if it passes THE FIRST SECOND below. If it doesn't, remake it in the new format first. The physics videos made on or before Dec 30, 2026 (drop-vs-shoot, loop-height, falling-apple) use the old slow opening, so remake them.
+- If a finished, unposted video for a channel is waiting on the `videos` branch, post that instead of making a new one, but only if it passes THE FIRST SECOND below. If it doesn't, remake it in the new format first. The physics videos made on or before Dec 30, 2026 (drop-vs-shoot, loop-height) use the old slow opening, so remake them.
 - Work in this order: physics, chess, Coast Guard. Finish and post one before starting the next. If one fails, note why and move on.
 
 # THE FIRST SECOND (every channel)
@@ -69,7 +69,6 @@ Why: on Dec 30, 2026 the rescue and chess videos reached 1,000 to 2,100 views in
 - BOTTOM HALF: fast-changing cinematic shots that jump a lot: a thinking face, a hand moving a piece, a close-up, the king falling. Mix in 3D chess shots showing the same move as the board.
 - A new shot every 1 to 1.5 seconds, about 18 to 25 shots. Quick zoom-blur between them. One screen shake, on the checkmate.
 - The board, the voice, the captions and the shot below must all show the same move at the same time.
-
 - Start on a face or a move already happening, not on a board sitting still.
 
 3. FOOTAGE
