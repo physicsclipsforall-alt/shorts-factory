@@ -855,5 +855,202 @@
   ],
   "shots": [],
   "pinned_comment": "Almost nothing."
+ },
+ {
+  "slug": "dog-300ft-cliff",
+  "status": "rendered, on videos branch as coastguard-dog-300ft-cliff.mp4, not posted",
+  "title": "Somebody Fell 300 Feet. Then He Saw Who It Was",
+  "credit": "Video: U.S. Coast Guard",
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/USCG_Short%3B_A_rescue_on_New_Year%27s_Day%21.webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:USCG_Short;_A_rescue_on_New_Year's_Day!.webm",
+  "facts": "Leo, golden retriever, Ecola State Park OR, Jan 1 2024. Fell about 300 ft; owner said beach not reachable on foot and tide coming in; swimmer said it was his first dog rescue; dog survived. A German Shepherd fell about 300 ft at the same park in June 2023. Do not name the owners.",
+  "fact_sources": [
+   "https://spokesman.com/stories/2024/jan/03/golden-retriever-tumbles-off-cliff-near-cannon-bea",
+   "https://www.kptv.com/2024/01/02/coast-guard-rescues-dog-that-fell-off-cliff-ecola-state-park/?outputType=amp",
+   "https://ca.news.yahoo.com/coast-guard-saves-stranded-dog-190559593.html",
+   "https://www.mahoningmatters.com/news/nation-world/article283738803.html",
+   "https://militarytimes.com/news/your-military/2023/06/16/ruff-rescue-dog-saved-by-coast-guard-after-300-foot-tumble-from-cliff",
+   "https://www.cbsnews.com/news/german-shepherd-rescued-fell-off-cliff-video-ecola-state-park-oregon-coast-guard"
+  ],
+  "music": "heist",
+  "music_level": 0.075,
+  "hit": {
+   "line": 4
+  },
+  "lines": [
+   {
+    "say": "Somebody just fell down a three hundred foot cliff.",
+    "caps": [
+     "SOMEBODY JUST *FELL*",
+     "DOWN A *300 FOOT*",
+     "*CLIFF*"
+    ],
+    "gap": 0.15
+   },
+   {
+    "say": "The tide is coming in, and nobody can reach him on foot.",
+    "caps": [
+     "THE *TIDE* IS COMING IN",
+     "AND NOBODY CAN",
+     "REACH HIM *ON FOOT*"
+    ],
+    "gap": 0.15
+   },
+   {
+    "say": "So the Coast Guard sends in a rescue swimmer.",
+    "caps": [
+     "SO THE COAST GUARD",
+     "SENDS IN A",
+     "*RESCUE SWIMMER*"
+    ],
+    "gap": 0.15
+   },
+   {
+    "say": "But he has never saved anyone like this before.",
+    "caps": [
+     "BUT HE HAS *NEVER*",
+     "SAVED ANYONE",
+     "*LIKE THIS* BEFORE"
+    ],
+    "gap": 0.5
+   },
+   {
+    "say": "It's a dog.",
+    "caps": [
+     "IT'S A *DOG*"
+    ],
+    "gap": 0.55
+   },
+   {
+    "say": "And after that fall, he's still alive.",
+    "caps": [
+     "AND AFTER THAT FALL",
+     "HE'S STILL *ALIVE*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "So guess who else fell at this same park?",
+    "caps": [
+     "SO GUESS *WHO ELSE*",
+     "FELL AT THIS",
+     "*SAME PARK?*"
+    ],
+    "gap": 0.2
+   }
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "src": 0.0,
+    "cx": 0.66,
+    "zoom": [
+     1.6,
+     1.72
+    ]
+   },
+   {
+    "line": 0,
+    "src": 8.0,
+    "cx": 0.4,
+    "zoom": [
+     1.85,
+     1.75
+    ]
+   },
+   {
+    "line": 1,
+    "src": 33.4,
+    "cx": 0.36,
+    "zoom": [
+     1.6,
+     1.7
+    ]
+   },
+   {
+    "line": 1,
+    "src": 35.2,
+    "cx": 0.66,
+    "zoom": [
+     1.75,
+     1.62
+    ]
+   },
+   {
+    "line": 2,
+    "src": 7.4,
+    "cx": 0.5,
+    "zoom": [
+     1.6,
+     1.66
+    ]
+   },
+   {
+    "line": 3,
+    "src": [
+     0.9,
+     3.1
+    ],
+    "cx": 0.36,
+    "zoom": [
+     1.6,
+     1.95
+    ]
+   },
+   {
+    "line": 4,
+    "src": 14.6,
+    "cx": 0.43,
+    "cy": 0.6,
+    "zoom": [
+     2.42,
+     2.6
+    ],
+    "caption": "high"
+   },
+   {
+    "line": 5,
+    "src": 19.6,
+    "cx": 0.42,
+    "cy": 0.6,
+    "zoom": [
+     2.55,
+     2.42
+    ],
+    "caption": "high"
+   },
+   {
+    "line": 5,
+    "src": 29.6,
+    "cx": 0.5,
+    "zoom": [
+     1.6,
+     1.7
+    ]
+   },
+   {
+    "line": 6,
+    "src": [
+     40.55,
+     41.25
+    ],
+    "cx": 0.36,
+    "cy": 0.5,
+    "zoom": [
+     1.62,
+     1.66
+    ]
+   },
+   {
+    "line": 6,
+    "src": 44.8,
+    "cx": 0.4,
+    "zoom": [
+     1.6,
+     1.75
+    ]
+   }
+  ],
+  "pinned_comment": "Another dog! In June 2023 a German Shepherd fell about 300 feet at the same park. The Coast Guard lifted that dog out too, and the owner said the pup was doing just fine."
  }
 ]
