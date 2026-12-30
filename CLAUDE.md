@@ -15,6 +15,10 @@ Public posting approved for: none yet. (Add a channel here only when Graham says
 
 Full daily instructions: `prompts/daily.md` (single channel: `prompts/physics.md`, `prompts/chess.md`, `prompts/coast-guard.md`).
 
+## Daily puzzle (Etsy shop OddPiecePuzzles)
+Full instructions: `prompts/puzzle.md`. Log: `puzzles.json`. Print file tool: `tools/puzzle/print_ready.py`.
+Make a Printify draft and show Graham the picture. Never publish to Etsy until he replies APPROVE to that picture. Puzzle art goes only on the short-lived `puzzle-temp` branch, never on `main`.
+
 ## Tools
 - Physics: `tools/physics-shorts/scripts/physics_short.py` (simulated; no clips needed). Format: guess, wait, payoff. Objects must look clearly different.
 - Chess: `tools/chess-shorts` (animated, no clips) and `tools/chess-cinema/scripts/board.py` (live board on top, real clips and 3D below; the preferred look). Moves must pass python-chess.
