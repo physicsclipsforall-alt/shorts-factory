@@ -88,5 +88,32 @@
   "video_id": "Uv_YLljZluw",
   "date": "2026-12-31",
   "privacy": "public"
+ },
+ {
+  "channel": "@physicsclipsforall",
+  "story": "stacked-balls (seen on the channel, not posted by this run)",
+  "title": "Drop these together. How high does it bounce? 🏀🎾",
+  "video_id": "S-Y4IzlfecQ",
+  "date": "2026-12-31",
+  "privacy": "public"
+ },
+ {
+  "channel": "@physicsclipsforall",
+  "story": "unknown: AIs planned a wedding (seen on the channel, not posted by the repo tools, not physics)",
+  "title": "AIs had one job. They threw a wedding",
+  "video_id": "4Y9nGjj12FI",
+  "date": "2026-12-30",
+  "privacy": "public"
+ },
+ {
+  "channel": "@chessclipsforall",
+  "story": "queen-bait-board (dramatized; position and moves checked with python-chess)",
+  "title": "One move from checkmate, he gave away his queen 😳",
+  "video_id": "ZNsv8plvUsM",
+  "date": "2026-12-31",
+  "privacy": "private",
+  "sources": [
+   "Made-up story. python-chess: 3r2k1/p4p1p/1p3PpQ/3q4/8/8/PP3PPP/R5K1 b, 1...Qd1+ 2.Rxd1 (only legal move) Rxd1#"
+  ]
  }
 ]

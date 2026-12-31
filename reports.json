@@ -106,5 +106,88 @@
    }
   ],
   "etsy_public_sales": 0
+ },
+ {
+  "date": "2026-12-31",
+  "time": "16:40 ET",
+  "subscribers": {
+   "@physicsclipsforall": 0,
+   "@chessclipsforall": 0,
+   "@coastguardsaves": 4
+  },
+  "videos": [
+   {
+    "id": "S-Y4IzlfecQ",
+    "views": 560,
+    "likes": 3,
+    "comments": 2
+   },
+   {
+    "id": "4Y9nGjj12FI",
+    "views": 7,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "L7SqXv8tsmY",
+    "views": 1081,
+    "likes": 4,
+    "comments": 0
+   },
+   {
+    "id": "6A_sEXV5OgA",
+    "views": 145,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "nCp56fGhqxY",
+    "views": 132,
+    "likes": 3,
+    "comments": 0
+   },
+   {
+    "id": "vW8beDw-gbY",
+    "views": 1402,
+    "likes": 27,
+    "comments": 1
+   },
+   {
+    "id": "Uv_YLljZluw",
+    "views": 1507,
+    "likes": 25,
+    "comments": 2
+   },
+   {
+    "id": "Qk3nrDHpLUM",
+    "views": 1045,
+    "likes": 6,
+    "comments": 1
+   },
+   {
+    "id": "J7JPMruUH_w",
+    "views": 1026,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "HRQe-nACA1w",
+    "views": 1331,
+    "likes": 6,
+    "comments": 0
+   },
+   {
+    "id": "ge1MlrxE_3E",
+    "views": 2459,
+    "likes": 16,
+    "comments": 1
+   }
+  ],
+  "avg_percent_viewed_partial": {
+   "ge1MlrxE_3E": 89.79,
+   "HRQe-nACA1w": 98.53,
+   "vW8beDw-gbY": 73.55
+  },
+  "etsy_public_sales": null
  }
 ]
