@@ -1052,5 +1052,188 @@
    }
   ],
   "pinned_comment": "Another dog! In June 2023 a German Shepherd fell about 300 feet at the same park. The Coast Guard lifted that dog out too, and the owner said the pup was doing just fine."
+ },
+ {
+  "slug": "cruise-ship-six",
+  "title": "Six men were lost at sea. Then we learned who had the other six",
+  "credit": "Video: U.S. Coast Guard",
+  "speed": 1.17,
+  "music": "cinematic",
+  "music_level": 0.085,
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/USCG_Short%3B_Caribbean_Rescue.webm",
+  "lines": [
+   {
+    "say": "Six men are floating in the open ocean.",
+    "caps": [
+     "*SIX MEN* ARE",
+     "FLOATING IN THE",
+     "*OPEN OCEAN*"
+    ],
+    "gap": 0.08
+   },
+   {
+    "say": "Their cargo ship went down overnight.",
+    "caps": [
+     "THEIR *CARGO SHIP*",
+     "WENT *DOWN*",
+     "OVERNIGHT"
+    ],
+    "gap": 0.12
+   },
+   {
+    "say": "So a Coast Guard swimmer jumps in.",
+    "caps": [
+     "SO A COAST GUARD",
+     "SWIMMER *JUMPS IN*"
+    ],
+    "gap": 0.2
+   },
+   {
+    "say": "All six are pulled out alive.",
+    "caps": [
+     "*ALL SIX*",
+     "PULLED OUT *ALIVE*"
+    ],
+    "gap": 0.45
+   },
+   {
+    "say": "But that ship had twelve men on it.",
+    "caps": [
+     "BUT THAT SHIP",
+     "HAD *TWELVE* MEN"
+    ],
+    "gap": 0.2
+   },
+   {
+    "say": "The other six were already safe. Guess who found them?",
+    "caps": [
+     "THE *OTHER SIX*",
+     "WERE ALREADY *SAFE*",
+     "*GUESS WHO*",
+     "FOUND THEM?"
+    ],
+    "gap": 0.5
+   }
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "src": [
+     8.4,
+     10.15
+    ],
+    "zoom": [
+     1,
+     1.1
+    ],
+    "cx": 0.62
+   },
+   {
+    "line": 1,
+    "src": 10.55,
+    "zoom": [
+     1,
+     1.08
+    ],
+    "cx": 0.55
+   },
+   {
+    "line": 1,
+    "src": 0.05,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "cx": 0.78,
+    "share": 0.9
+   },
+   {
+    "line": 2,
+    "src": 4.35,
+    "zoom": [
+     1,
+     1.1
+    ],
+    "cx": 0.42
+   },
+   {
+    "line": 3,
+    "src": 16.3,
+    "zoom": [
+     1,
+     1.05
+    ],
+    "cx": 0.55
+   },
+   {
+    "line": 3,
+    "src": 32.2,
+    "zoom": [
+     1,
+     1.06
+    ],
+    "cx": 0.45,
+    "share": 1.1
+   },
+   {
+    "line": 4,
+    "src": 24,
+    "zoom": [
+     1,
+     1.1
+    ],
+    "cx": 0.4
+   },
+   {
+    "line": 5,
+    "src": 2.55,
+    "zoom": [
+     1,
+     1.08
+    ],
+    "cx": 0.72,
+    "share": 1
+   },
+   {
+    "line": 5,
+    "src": 28.2,
+    "zoom": [
+     1,
+     1.08
+    ],
+    "cx": 0.5,
+    "share": 0.8
+   },
+   {
+    "line": 5,
+    "src": [
+     9.05,
+     10.1
+    ],
+    "zoom": [
+     1,
+     1
+    ],
+    "cx": 0.4,
+    "share": 1.1
+   }
+  ],
+  "hit": {
+   "line": 4
+  },
+  "facts": [
+   "Cargo vessel Two Brothers capsized overnight about 30 miles north of Puerto Plata, Dec 13, 2023",
+   "Carnival Vista took six men off a life raft and reported six more missing",
+   "A USCG MH-60 Jayhawk crew found the other six holding onto debris and hoisted all six",
+   "All 12 reported in good health"
+  ],
+  "sources": [
+   "https://www.news.uscg.mil/Press-Releases/Article/3617218/coast-guard-rescues-6-people-from-sunken-vessel-off-dominican-republic/",
+   "https://maritime-executive.com/article/carnival-vista-diverts-cruise-to-rescue-six-people-from-capsized-cargo-ship",
+   "https://www.foxweather.com/weather-news/coast-guard-carnival-cruise-ship-vista-rescue-12-sailors-boat-sinks-dominican-republic"
+  ],
+  "pinned_comment": "A cruise ship! The Carnival Vista found the other six in a life raft before sunrise, then told rescuers that six more were still missing. All 12 made it home in good health.",
+  "status": "made",
+  "note": "clip.webm = Wikimedia clip cropped to its middle square: ffmpeg crop=1080:1072:0:424, jump brightened"
  }
 ]
