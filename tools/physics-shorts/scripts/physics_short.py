@@ -251,7 +251,76 @@ def tennewton(c,t,B):
         for w in(-34,34): c.circ(x+w,yy+26,17,col,5,.2,gh); q=s*sc/17; c.line([(x+w,yy+26),(x+w+13*math.cos(q),yy+26+13*math.sin(q))],col,3,gh,glow=False)
         if done: tt=(tau-math.sqrt(2*D/a))/.03; c.text('1st' if k=='A' else '2nd',x-150,yy-16,44,col,ease(tt))
         if tau>0: c.meter((1262 if k=='A' else 1326),'Speed '+k,'%.1f m/s'%v,v/5.4,col,ease((t-go)/.3))
+_sb={}
+def stackpath():
+    """basketball + tennis ball dropped 1 m, perfect bounces, no air. h = tennis height above the basketball's resting top, b = basketball height off the floor"""
+    if _sb: return _sb['P']
+    M,m=.600,.058; h=b=1.0; vh=vb=0.0; dt=1/4000; P=[]; hit=None; t=0
+    while t<3.2:
+        P.append((h,b,vh,vb)); vh-=g*dt; vb-=g*dt; h+=vh*dt; b+=vb*dt
+        if b<=0 and vb<0: b=0; vb=-vb
+        if h<=b and vh<vb:
+            h=b; vh,vb=((m-M)*vh+2*M*vb)/(M+m),((M-m)*vb+2*m*vh)/(M+m)
+            if hit is None: hit=t
+        t+=dt
+    k=(3*M-m)/(M+m); pk=max(range(len(P)),key=lambda i:P[i][0]); assert abs(P[pk][0]-k*k)<.06 and 6.8<k*k<7.2,(P[pk][0],k*k)
+    _sb.update(P=P,hit=hit,peak=pk*dt); return P
+OR,TB=(1,.50,.12),(.80,.95,.18)
+def bball(c,x,y,r,ph=0):
+    k=c.c; p=c.cr.RadialGradient(x-r*.38,y-r*.42,r*.05,x-r*.1,y-r*.1,r*1.12)
+    for o,m in((0,1.5),(.3,1.0),(.75,.70),(1,.35)): p.add_color_stop_rgb(o,*[min(1,v*m) for v in OR])
+    k.new_path(); k.arc(x,y,r,0,2*math.pi); k.set_source(p); k.fill(); k.save(); k.new_path(); k.arc(x,y,r,0,2*math.pi); k.clip(); w=max(2,r*.055); dk=(.12,.05,.02)
+    k.translate(x,y); k.rotate(ph); c.line([(-r,0),(r,0)],dk,w,glow=False); c.line([(0,-r),(0,r)],dk,w,glow=False)
+    for q in(-1,1): k.new_path(); k.arc(q*r*1.25,0,r*.85,0,2*math.pi); c.stroke(dk,w,glow=False)
+    k.restore(); k.new_path(); k.arc(x,y,r,0,2*math.pi); c.stroke(OR,3)
+def tball(c,x,y,r):
+    k=c.c; k.new_path(); k.arc(x,y,r,0,2*math.pi); k.set_source_rgb(*TB); k.fill(); k.save(); k.new_path(); k.arc(x,y,r,0,2*math.pi); k.clip()
+    for q in(-1,1): k.new_path(); k.arc(x+q*r*1.3,y,r*.95,0,2*math.pi); c.stroke((1,1,1),max(2,r*.13),glow=False)
+    k.restore(); k.new_path(); k.arc(x,y,r,0,2*math.pi); c.stroke(TB,3)
+def camera(c,t,shots):
+    """shots: (start, (zoom,x,y), (zoom,x,y)) in time order; centers x,y in the scene area. Call c.c.restore() before drawing meters."""
+    i=max(j for j,q in enumerate(shots) if q[0]<=t or j==0); a=shots[i]; e=shots[i+1][0] if i+1<len(shots) else a[0]+3; u=ease((t-a[0])/(e-a[0])); z,x,y=[p+(q-p)*u for p,q in zip(a[1],a[2])]
+    c.c.save(); c.c.rectangle(0,450,W,750); c.c.clip(); c.c.translate(540,830); c.c.scale(z,z); c.c.translate(-x,-y); return z
+def stack(c,t,B):
+    P=stackpath(); go=B[2][0]+.25; hit,pk=_sb['hit'],_sb['peak']; gy=1165; X=400; f1=hit/.40
+    u=max(0,t-go); tau=u*.40 if u<f1 else hit+(u-f1)*.62; tau=min(tau,pk); last=t>=B[5][0]; why=B[4][0]<=t<B[5][0]
+    frame_ui(c,'How high does it bounce?',r'$v\approx 2.65\,v_0\ \ \Rightarrow\ \ h\approx 7\,h_0$',ease((t-B[4][0])/.4) if not last else 0,vote(c,t,B,[('Same',CY),('3x',PK),('7x',YE)]))
+    b0,b1,b2,b4,b5=B[0][0],B[1][0],B[2][0],B[4][0],B[5][0]; wide=(1,540,830); hx=go+f1; q0=(b1-b0)/3; q1=(b2-b1)/4; m=(b5-b4)
+    zm=camera(c,t,[(b0,(2.05,330,625),(1.85,330,630)),(b0+q0,(1,540,830),(1.08,540,830)),(b0+2*q0,(1.12,545,800),(1.24,545,760)),
+      (b1,(1.24,545,760),(1.12,545,790)),(b1+q1,(2.8,X,620),(3.1,X,615)),(b1+2*q1,(1.9,330,635),(2.0,330,635)),(b1+3*q1,wide,(1.15,545,810)),
+      (go,(1.1,500,830),(1.1,500,830)),(hx-.25,(1.8,X,960),(2.4,X,1015)),(hx+.03,wide,(1.04,540,832)),(hx+1.1,(1.7,X+130,690),(1.6,X+130,700)),(go+f1+(pk-hit)/.62-.1,wide,(1.04,530,832)),
+      (B[3][0]+.3,(2.0,X+10,640),(2.1,X+10,640)),(B[3][0]+1.4,wide,(1.06,540,838)),
+      (b4,(1.0,540,830),(1.06,560,835)),(b4+m*.28,(1.15,625,870),(1.2,625,870)),(b4+m*.5,wide,wide),(b4+m*.75,(1.4,690,670),(1.5,700,650)),
+      (b5,(1.5,560,900),(1.4,560,800)),(b5+1.1,wide,(1.08,540,830)),(b5+2.1,(1.8,600,650),(1.95,600,650))])
+    c.line([(-300,gy),(1380,gy)],DM,6,glow=False); [c.line([(80+i*62,gy+2),(56+i*62,gy+26)],DM,2,.6,glow=False) for i in range(16)]
+    if last:
+        b=6*math.sin(t*6); r1,r2,r3=120,62,30; y=gy-70+b; bball(c,540,y-r1,r1); tball(c,540,y-2*r1-r2,r2); c.circ(540,y-2*r1-2*r2-r3,r3,PK,6,.9)
+        c.text('?',760,y-2*r1-2*r2-r3,90,PK); c.arrow(540,y-2*r1-2*r2-2*r3-16,540,y-2*r1-2*r2-2*r3-130-16*math.sin(t*6),PK,8); c.c.restore(); return
+    if why:                                                  # slow close-up of the double hit
+        w=(t-B[4][0])/(B[4][1]-B[4][0]); R,r=170,74; by=gy; a=.50
+        lift=0 if w<a else (w-a)/(1-a); up=min(1,w/.28)
+        if w<.28: hb,ht=(1-up)*110,(1-up)*110+0
+        elif w<a: q=(w-.28)/(a-.28); hb=34*q; ht=34*q+70*(1-q)*(q>0)*min(1,q*6)
+        else: hb=34+lift*60; ht=34+lift*165
+        cy=by-R-hb; ty=by-2*R-ht-r; bball(c,X+60,cy,R); tball(c,X+60,ty,r); ax=X+60+R+70
+        if w<.28: c.arrow(ax,cy-60,ax,cy+60,CY,9); c.text('$v_0$',ax+46,cy,40,CY,1,'l'); c.arrow(ax,ty-60,ax,ty+60,CY,9); c.text('$v_0$',ax+46,ty,40,CY,1,'l')
+        elif w<a: c.arrow(ax,cy+60,ax,cy-60,OR,9); c.text('$v_0$ up',ax+46,cy,40,OR,1,'l'); c.arrow(ax,ty-60,ax,ty+60,CY,9); c.text('$v_0$ down',ax+46,ty,40,CY,1,'l')
+        else: z_=min(1,lift*4); c.arrow(ax,ty+100,ax,ty+100-190*z_,TB,13); c.text(r'$2.65\,v_0$ up',ax+46,ty,44,TB,z_,'l')
+        c.c.restore(); return
+    h,b,vh,vb=P[min(len(P)-1,int(tau*4000))]; mx=max(1.0,h) if tau>hit else 1.0
+    s=min(455,610/(mx+.42)); Rd=max(.12*s,30); rd=max(.034*s,19) if tau>hit else max(.034*s,24); base_=gy-2*Rd; Y=lambda q:base_-q*s
+    if tau==0: y0=4*math.sin(t*5); 
+    else: y0=0
+    for n in range(1,8):
+        if Y(n)>470 and (n==1 or tau>hit): c.line([(X-90,Y(n)),(X+300,Y(n))],WH if n==1 else DM,3 if n==1 else 2,.6,glow=False,dash=[12,12]); c.text(('start height' if n==1 and tau<=hit else '%dx'%n),X+325,Y(n),34,WH if n==1 else (YE if h>=n-.02 else DM),1,'l')
+    if tau>hit: c.line([(X,Y(b)),(X,Y(h))],TB,6,.45)
+    bball(c,X,gy-b*s-Rd+y0,Rd,0); tball(c,X,Y(h)-rd+y0,rd)
+    if tau==0 and zm<2.5: c.text('tennis ball',X-60,Y(h)-rd,34,TB,1,'r'); c.text('basketball',X-Rd-26,gy-b*s-Rd,34,OR,1,'r')
+    if tau>=pk: v=ease((t-go-f1-(pk-hit)/.62)/.18); c.text('7x',X-150,Y(h)+70,92,YE,v)
+    c.c.restore()
+    if tau>0: a=ease((t-go)/.3); c.meter(1245,'Tennis','%.1f m/s'%abs(vh),abs(vh)/12.4,TB,a); c.meter(1310,'Basket','%.1f m/s'%abs(vb),abs(vb)/12.4,OR,a); c.text('perfect bounces, no air',540,1372,25,DM,a)
 P={
+'stacked-balls':dict(draw=stack,music='heist',hit=(2,0),lines=[("Put a tennis ball on a basketball, and drop them together.",.15),("How high does the tennis ball bounce?",2.5),("Watch.",3.75),("Seven times higher than where it started.",.35),("The basketball bounces first, and slams into it on the way up.",.75),("So what happens if you stack three balls?",1.0)]),
 'fastest-path':dict(draw=fastest,music='dark-beat',hit=(2,0),lines=[("Three tracks. Same start, same finish.",.15),("Which ball gets there first?",2.4),("Go!",3.55),("The curve wins, even though it's longer than the straight line.",.3),("It drops early, so it's fast for the whole trip.",.4),("Now start a ball halfway down the curve. Does it take less time, more time, or the same?",1.0)]),
 'drop-vs-shoot':dict(draw=dropshoot,music='cinematic',hit=(2,0),lines=[("One ball is dropped. One is shot sideways, at the same instant.",.15),("Which one hits the ground first?",2.4),("Watch.",2.3),("It's a tie. Exactly the same time.",.35),("Moving sideways doesn't slow down the fall.",.4),("So would a bullet hit the ground with a dropped ball?",1.0)]),
 'ten-newtons':dict(draw=tennewton,music='heist',hit=(2,0),lines=[("Two identical carts, both pulled by ten newtons. But B uses a hanging weight.",.15),("Which cart wins?",2.6),("Go!",3.5),("Cart A wins, and it's not even close.",.35),("The weight has to pull itself along too. So cart B only feels about five newtons.",.5),("But what if the weight was a thousand times heavier?",1.0)]),
@@ -268,7 +337,7 @@ class V(base.Film):
         import glob
         from PIL import ImageFont
         z.s,z.d,z.p=s,d,p; z.B=json.load(open(d+'/beats.json')); z.L=z.B[-1][1]; z.hit=z.B[p['hit'][0]][p['hit'][1]]
-        f=ImageFont.truetype(glob.glob('/usr/share/fonts/**/Montserrat[[]wght[]].ttf',recursive=True)[0],50); f.set_variation_by_axes([700]); z.f=f; z.C=[]
+        f=ImageFont.truetype(glob.glob('/usr/share/fonts/**/Montserrat[[]wght[]].ttf',recursive=True)[0],64); f.set_variation_by_axes([850]); z.f=f; z.C=[]
         for (a,b),l in zip(z.B,s['lines']):
             e=b-l['gap']+.1; ch=[];cur=''
             for w in l['say'].split():
@@ -291,7 +360,7 @@ def go(k,mode):
         for i,t in enumerate(T): o.paste(z.frame(int(t*F)).resize((330,586),Image.LANCZOS),(330*(i%6),586*(i//6)))
         o.save(d+'/stills.png'); return
     z.audio(d+'/mix.wav'); os.makedirs(CWD+'/out',exist_ok=True); o=f'{CWD}/out/physics-{k}.mp4'; tmp=d+'/tmp.mp4'
-    q=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(F),'-i','-','-i',d+'/mix.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=7','-ar',str(SR),'-c:v','libx264','-crf','17','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',tmp],stdin=subprocess.PIPE)
+    q=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(F),'-i','-','-i',d+'/mix.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=7','-ar',str(SR),'-c:v','libx264','-crf','16','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',tmp],stdin=subprocess.PIPE)
     for i in range(round(z.L*F)): q.stdin.write(z.frame(i).tobytes())
     q.stdin.close(); assert q.wait()==0; os.rename(tmp,o); print('MADE',o,f'{z.L:.1f}s'); print('HEARD:',base.hear(o))
 if __name__=='__main__':

@@ -10,7 +10,7 @@ STORY is a slug in stories.json. Work files go in ./work/<slug>/, videos in ./ou
 import sys,os,json,subprocess,glob
 import numpy as np
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(HERE); CWD=os.getcwd()
-CACHE=os.path.join(CWD,'cache'); W,H,F,SR=1080,1920,30,48000
+CACHE=os.path.join(CWD,'cache'); W,H,F,SR=1080,1920,60,48000
 MUSIC={ # public domain (CC0); 'drop' = second where the track hits
  'dark-beat':('freemusicarchive.org/HoliznaCC0 - Tension In The Air.mp3',86.01),
  'cinematic':('freepd.com/Epic Blockbuster 2.mp3',66.57),

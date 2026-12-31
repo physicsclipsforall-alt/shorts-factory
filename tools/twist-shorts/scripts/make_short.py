@@ -11,6 +11,7 @@ import sys,os,json,subprocess,glob
 import numpy as np
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(HERE); CWD=os.getcwd()
 CACHE=os.path.join(CWD,'cache'); W,H,F,SR=1080,1920,30,48000
+MAXSHOT=1.25  # seconds before a shot must change
 MUSIC={ # public domain (CC0); 'drop' = second where the track hits
  'dark-beat':('freemusicarchive.org/HoliznaCC0 - Tension In The Air.mp3',86.01),
  'cinematic':('freepd.com/Epic Blockbuster 2.mp3',66.57),
@@ -78,9 +79,20 @@ class Film:
             for x in g:
                 e=t+(b-a)*x.get('share',1)/tot; q=dict(x,t0=t,t1=e); q['src']=[q['src'],q['src']+(e-t)] if not isinstance(q['src'],list) else q['src']
                 assert 0<=min(q['src']) and max(q['src'])<=z.T+.1,f'shot outside clip: {x}'; z.S.append(q); t=e
-        hit=s.get('hit'); z.hit=None
+        hit=s.get('hit'); z.hit=None; whole=list(z.S)
         if hit:
-            q=next(x for x in z.S if x['line']==hit['line']); a,b=q['src']; z.hit=q['t0']+(q['t1']-q['t0'])*((hit['src']-a)/(b-a) if b!=a and 'src' in hit else 0)
+            q=next(x for x in whole if x['line']==hit['line']); a,b=q['src']; z.hit=q['t0']+(q['t1']-q['t0'])*((hit['src']-a)/(b-a) if b!=a and 'src' in hit else 0)
+        # long shots become two: a punch-in on sharp clips, a pull-back on soft ones
+        z.S=[]
+        for q in whole:
+            d=q['t1']-q['t0']
+            if d<=MAXSHOT or q.get('hold'): z.S.append(q); continue
+            n=int(np.ceil(d/MAXSHOT)); a,b=q['src']; u0,u1=q.get('zoom',[1,1.06])
+            for j in range(n):
+                k=(1.25 if z.h>=720 else 1/1.25) if j%2 else 1
+                z.S.append(dict(q,t0=q['t0']+d*j/n,t1=q['t0']+d*(j+1)/n,src=[a+(b-a)*j/n,a+(b-a)*(j+1)/n],zoom=[max(1,u0*k),max(1,u1*k)]))
+        if z.h<720: print(f'WARNING: soft clip ({z.w}x{z.h}). Prefer 720p or better.')
+        print(f'{len(z.S)} shots, {z.L/len(z.S):.2f}s each')
         z.key=None; z.cr=font(30,700)
     def cap(z,txt):
         from PIL import Image,ImageDraw
@@ -117,7 +129,7 @@ class Film:
         ch=z.h/m; cw=ch*W/H
         if cw>x1-x0: cw=x1-x0; ch=cw*H/W
         x=min(max(q.get('cx',.5)*z.w-cw/2,x0),x1-cw); y=min(max(q.get('cy',.5)*z.h-ch/2,0),z.h-ch)
-        im=im.resize((W,H),Image.LANCZOS,box=(x,y,x+cw,y+ch)); d=ImageDraw.Draw(im); d.text((48,150),z.s['credit'],font=z.cr,fill='white',stroke_width=3,stroke_fill='black')
+        im=im.resize((W,H),Image.LANCZOS,box=(x,y,x+cw,y+ch)).filter(ImageFilter.UnsharpMask(3,60,3)); d=ImageDraw.Draw(im); d.text((48,150),z.s['credit'],font=z.cr,fill='white',stroke_width=3,stroke_fill='black')
         c0,_,ci=z.C[max(j for j,c in enumerate(z.C) if c[0]<=t+1e-6)]; n=round((t-c0)*F); sc=[.62,.95,1.14,1.08,1.03][n] if 0<=n<5 else 1+.02*min(1,t-c0)
         o=ci.resize((int(ci.width*sc),int(ci.height*sc)),Image.BICUBIC); im.paste(o,((W-o.width)//2,(470 if q.get('caption')=='high' else 1330)-o.height//2),o)
         v=t-z.hit if z.hit is not None else -1
@@ -156,7 +168,7 @@ def stills(s,d):
     im.save(d+'/stills.png'); print(d+'/stills.png')
 def render(s,d):
     z=Film(s,d); z.audio(d+'/mix.wav'); os.makedirs(CWD+'/out',exist_ok=True); o=f"{CWD}/out/{s['slug']}.mp4"; tmp=d+'/tmp.mp4'
-    p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(F),'-i','-','-i',d+'/mix.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=7','-ar',str(SR),'-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',tmp],stdin=subprocess.PIPE)
+    p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(F),'-i','-','-i',d+'/mix.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=7','-ar',str(SR),'-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',tmp],stdin=subprocess.PIPE)
     for i in range(round(z.L*F)): p.stdin.write(z.frame(i).tobytes())
     p.stdin.close(); assert p.wait()==0; os.rename(tmp,o); print(o,f'{z.L:.1f}s'); print('HEARD:',hear(o))
 if __name__=='__main__':

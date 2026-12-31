@@ -13,8 +13,16 @@ Why: on Dec 30, 2026 the rescue and chess videos reached 1,000 to 2,100 views in
 - Something moves on screen from the very first frame. No title card, no still setup, no slow intro.
 - The first frame fills the screen with one big, bright subject you understand with the sound off.
 - The first line has stakes or something strange in it. Not a description of the setup.
-- Never go more than 2 seconds without a new shot, a camera move or a visible change. The one exception is the short freeze in physics.
+- Never go more than 1.25 seconds without a new shot, a camera move or a visible change. The one exception is the short freeze in physics.
 - Shorter is better. Cut every line the story survives without.
+
+# PICTURE QUALITY AND PACE (every channel)
+Graham asked for this on Dec 31, 2026: better quality, with more on screen to keep people watching.
+- A new shot, angle or punch-in about every second, never more than 1.25 seconds on one shot. A 15-second video needs 13 or more shots.
+- Physics runs at 60 fps and uses `camera()` in physics_short.py: close-ups, a follow shot on the action, a slow-motion hit, then a wide view for the answer. The short wait for the answer still needs camera moves.
+- Real footage: choose 720p or better, 1080p when there is one. Skip a clip under 720p unless the story is much stronger than the rest, and say so in the report. Never upscale a clip to 60 fps or invent detail.
+- Coast Guard shots over 1.25 seconds are cut in two by make_short.py. Still choose different moments yourself; a punch-in is the backup.
+- More cuts must not make it confusing: the ball, person or move being talked about is always on screen.
 
 # PHYSICS: @physicsclipsforall
 
@@ -37,7 +45,7 @@ Why: on Dec 30, 2026 the rescue and chess videos reached 1,000 to 2,100 views in
 - Objects MUST look clearly different from each other: different shape, color, texture and label. The ball and the disk looked the same once, and I had to ask for a fix.
 - NO near-black background with thin lines. Use a bright or colorful scene, thick solid objects and big bold text, readable on a phone at arm's length. The objects and track fill most of the screen.
 - Use things people know (a bowling ball, a car, a skateboarder, a roller coaster) instead of carts A and B.
-- Move the camera: follow the action, push in for the freeze, use a close-up or slow motion for the finish. At least 4 different views per video.
+- Move the camera: follow the action, push in for the freeze, use a close-up or slow motion for the finish. At least 12 shots per video.
 - Open with real footage or photos of the real thing when you can find some that fit (NASA, Wikimedia Commons, public domain or CC BY). Check each license. If you can't download any, animate everything.
 - Change the background, colors, layout and camera from the last video. The first three all shared one template and looked like copies.
 
@@ -119,7 +127,7 @@ Why: on Dec 30, 2026 the rescue and chess videos reached 1,000 to 2,100 views in
 
 4. EDIT
 - Vertical 1080x1920, 30 fps, full screen. Compress it hard: no dead time.
-- New shot or angle every 1 to 2.5 seconds. Use slow push-ins and tight crops on the person, the helicopter or the wave.
+- New shot or angle about every second, 1.25 at most. Use slow push-ins and tight crops on the person, the helicopter or the wave.
 - Big bold captions that pop, 2 to 4 words at a time, in sync with the voice. Color the key words. Never cover the person being rescued.
 - Vary the opening, music and pacing from the last video so they don't look like copies.
 
@@ -134,7 +142,7 @@ Why: on Dec 30, 2026 the rescue and chess videos reached 1,000 to 2,100 views in
 - If the footage site is blocked, skip Coast Guard today and tell me. Don't fake a rescue with animation.
 
 # CHECK EVERY VIDEO BEFORE POSTING
-- 1080x1920, 30 fps, under 50 MB.
+- 1080x1920, 30 fps (physics 60), under 50 MB.
 - Look at a frame from every shot. Fix anything blocked, badly cropped, blurry or hard to read.
 - Transcribe the finished audio and compare it with the script.
 - Reread every factual line against your sources. Remove anything you can't back up.

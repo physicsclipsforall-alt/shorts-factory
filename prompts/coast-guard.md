@@ -5,6 +5,14 @@ SETUP
 - Use the tool in tools/twist-shorts and its stories.json.
 - Read posted.json and the uploads on @coastguardsaves. Never repeat a story.
 
+## PICTURE QUALITY AND PACE (every channel)
+Graham asked for this on Dec 31, 2026: better quality, with more on screen to keep people watching.
+- A new shot, angle or punch-in about every second, never more than 1.25 seconds on one shot. A 15-second video needs 13 or more shots.
+- Physics runs at 60 fps and uses `camera()` in physics_short.py: close-ups, a follow shot on the action, a slow-motion hit, then a wide view for the answer. The short wait for the answer still needs camera moves.
+- Real footage: choose 720p or better, 1080p when there is one. Skip a clip under 720p unless the story is much stronger than the rest, and say so in the report. Never upscale a clip to 60 fps or invent detail.
+- Coast Guard shots over 1.25 seconds are cut in two by make_short.py. Still choose different moments yourself; a punch-in is the backup.
+- More cuts must not make it confusing: the ball, person or move being talked about is always on screen.
+
 1. PICK THE STORY
 - Real rescues with real footage, Coast Guard first: helicopter hoists, people lost at sea, sinking boats, trapped crews. If no new Coast Guard story checks out, use a police or deputy rescue from stories.json.
 - It MUST have a twist: something unexpected happens, or the person isn't who you'd think. Example: a man steals a yacht, the Coast Guard saves him, then the rescue video gets him caught. A normal rescue with no twist is not good enough.
@@ -30,7 +38,7 @@ SETUP
 
 4. EDIT
 - Vertical 1080x1920, 30 fps, full screen. Compress it hard: no dead time.
-- New shot or angle every 1 to 2.5 seconds. Use slow push-ins and tight crops on the person, the helicopter or the wave.
+- New shot or angle about every second, 1.25 at most. Use slow push-ins and tight crops on the person, the helicopter or the wave.
 - Big bold captions that pop, 2 to 4 words at a time, in sync with the voice. Color the key words. Never cover the person being rescued.
 - Vary the opening, music and pacing from the last video so they don't look like copies.
 

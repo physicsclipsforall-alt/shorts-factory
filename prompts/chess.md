@@ -1,5 +1,13 @@
 # CHESS: @chessclipsforall
 
+## PICTURE QUALITY AND PACE (every channel)
+Graham asked for this on Dec 31, 2026: better quality, with more on screen to keep people watching.
+- A new shot, angle or punch-in about every second, never more than 1.25 seconds on one shot. A 15-second video needs 13 or more shots.
+- Physics runs at 60 fps and uses `camera()` in physics_short.py: close-ups, a follow shot on the action, a slow-motion hit, then a wide view for the answer. The short wait for the answer still needs camera moves.
+- Real footage: choose 720p or better, 1080p when there is one. Skip a clip under 720p unless the story is much stronger than the rest, and say so in the report. Never upscale a clip to 60 fps or invent detail.
+- Coast Guard shots over 1.25 seconds are cut in two by make_short.py. Still choose different moments yourself; a punch-in is the backup.
+- More cuts must not make it confusing: the ball, person or move being talked about is always on screen.
+
 1. PICK THE STORY
 - One tense story with one clever idea people can follow: a queen given away as bait, a champion missing checkmate in one, a king hunted across the board, a trap that wins in a few moves.
 - It must have a twist, a moment you wait for, and something to guess in the comments. No chess knowledge needed.

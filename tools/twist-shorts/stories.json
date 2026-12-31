@@ -311,26 +311,28 @@
  },
  {
   "slug": "cruise-overboard",
-  "status": "todo",
-  "title": "He Went To The Bathroom And Woke Up In The Ocean",
+  "status": "made Dec 31, 2026 and sent to Graham, not posted yet. Do not make again.",
+  "title": "He went to the bathroom. He woke up in the ocean.",
   "credit": "Video: U.S. Coast Guard",
   "clip_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Coast_Guard_rescues_overboard_cruise_ship_passenger_near_Southwest_Pass%2C_La..webm",
   "source_page": "https://commons.wikimedia.org/wiki/File:Coast_Guard_rescues_overboard_cruise_ship_passenger_near_Southwest_Pass%2C_La..webm",
-  "facts": "Carnival Valor, Nov 23-24 2022. Passenger, 28, says he left for the bathroom about 11pm and woke in the water; nearly 20 hours by his account; spotted by a bulk carrier crew. Attribute his account with \"says\".",
+  "facts": "Carnival Valor, Nov 23-24 2022. Passenger, 28, says he left for the bathroom about 11pm and woke in the water; nearly 20 hours by his account; spotted by a bulk carrier crew. Attribute his account with \"says\". Reported missing by his sister on Thanksgiving Day. Rescue swimmer Richard Hoefle told WWL-TV he had about 30 seconds to a minute left.",
   "fact_sources": [
-   "https://abc7news.com/post/carnival-overboard-passenger-cruise-ship-man-james-michael-grimes-abc-news/12518369/"
+   "https://abc7news.com/post/carnival-overboard-passenger-cruise-ship-man-james-michael-grimes-abc-news/12518369/",
+   "https://cbsnews.com/news/carnival-cruise-ship-overboard-james-michael-grimes-rescue-gulf-of-mexico",
+   "https://globalnews.ca/news/9326855/james-michael-grimes-cruise-ship-overboard",
+   "https://www.yahoo.com/now/rescuer-says-cruise-passenger-pulled-163250995.html"
   ],
   "music": "dark-beat",
   "lines": [
    {
-    "say": "This man went on a cruise, and left to use the bathroom.",
+    "say": "This man left to use the bathroom on a cruise ship.",
     "caps": [
-     "THIS MAN WENT",
-     "ON A *CRUISE*",
-     "AND LEFT TO USE",
-     "THE *BATHROOM*"
+     "THIS MAN LEFT",
+     "TO USE THE *BATHROOM*",
+     "ON A *CRUISE SHIP*"
     ],
-    "gap": 0.3
+    "gap": 0.2
    },
    {
     "say": "He says he woke up in the ocean.",
@@ -338,14 +340,7 @@
      "HE SAYS HE *WOKE UP*",
      "IN THE *OCEAN*"
     ],
-    "gap": 0.35
-   },
-   {
-    "say": "No ship in sight.",
-    "caps": [
-     "*NO SHIP* IN SIGHT"
-    ],
-    "gap": 0.3
+    "gap": 0.45
    },
    {
     "say": "Nobody reported him missing until the next day.",
@@ -354,39 +349,185 @@
      "HIM *MISSING*",
      "UNTIL THE *NEXT DAY*"
     ],
-    "gap": 0.3
+    "gap": 0.25
    },
    {
-    "say": "Almost twenty hours later, a crew spotted something in the water.",
+    "say": "He says he treaded water for almost twenty hours.",
     "caps": [
-     "ALMOST *20 HOURS* LATER",
-     "A CREW SPOTTED",
-     "*SOMETHING* IN THE WATER"
+     "HE SAYS HE",
+     "TREADED WATER FOR",
+     "ALMOST *20 HOURS*"
     ],
     "gap": 0.3
    },
    {
-    "say": "What was it?",
+    "say": "Then a passing ship spotted him.",
     "caps": [
-     "*WHAT* WAS IT?"
+     "THEN A PASSING SHIP",
+     "*SPOTTED* HIM"
     ],
-    "gap": 0.12
+    "gap": 0.35
+   },
+   {
+    "say": "The rescue swimmer says he was almost out of time.",
+    "caps": [
+     "THE RESCUE SWIMMER",
+     "SAYS HE WAS ALMOST",
+     "*OUT OF TIME*"
+    ],
+    "gap": 0.25
+   },
+   {
+    "say": "Guess how much he had left.",
+    "caps": [
+     "GUESS HOW MUCH",
+     "HE HAD *LEFT*"
+    ],
+    "gap": 0.15
    }
   ],
-  "shots": [],
-  "pinned_comment": "He was alive. The Coast Guard called it a Thanksgiving miracle."
+  "shots": [
+   {
+    "line": 0,
+    "src": 3.0,
+    "cx": 0.46,
+    "cy": 0.53,
+    "zoom": [
+     1.35,
+     1.5
+    ],
+    "share": 1
+   },
+   {
+    "line": 0,
+    "src": 15.3,
+    "cx": 0.52,
+    "cy": 0.44,
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "share": 1
+   },
+   {
+    "line": 1,
+    "src": 18.6,
+    "cx": 0.44,
+    "cy": 0.45,
+    "zoom": [
+     1.5,
+     1.25
+    ],
+    "share": 1
+   },
+   {
+    "line": 2,
+    "src": 4.0,
+    "cx": 0.43,
+    "cy": 0.5,
+    "zoom": [
+     1.3,
+     1.5
+    ],
+    "share": 1
+   },
+   {
+    "line": 2,
+    "src": 19.7,
+    "cx": 0.47,
+    "cy": 0.42,
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "share": 1
+   },
+   {
+    "line": 3,
+    "src": 21.7,
+    "cx": 0.66,
+    "cy": 0.38,
+    "zoom": [
+     1.3,
+     1.4
+    ],
+    "share": 1
+   },
+   {
+    "line": 3,
+    "src": 11.0,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": [
+     1.4,
+     1.2
+    ],
+    "share": 1
+   },
+   {
+    "line": 4,
+    "src": 23.6,
+    "cx": 0.68,
+    "cy": 0.36,
+    "zoom": [
+     1.2,
+     1.45
+    ],
+    "share": 1
+   },
+   {
+    "line": 5,
+    "src": 97.6,
+    "cx": 0.35,
+    "cy": 0.6,
+    "zoom": [
+     1.35,
+     1.5
+    ],
+    "share": 1,
+    "caption": "high"
+   },
+   {
+    "line": 5,
+    "src": 100.2,
+    "cx": 0.35,
+    "cy": 0.6,
+    "zoom": [
+     1.5,
+     1.7
+    ],
+    "share": 1,
+    "caption": "high"
+   },
+   {
+    "line": 6,
+    "src": 2.0,
+    "cx": 0.48,
+    "cy": 0.5,
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "share": 1
+   }
+  ],
+  "pinned_comment": "About 30 seconds to a minute, according to the rescue swimmer who pulled him out.",
+  "hit": {
+   "line": 5
+  }
  },
  {
   "slug": "island-twice",
-  "status": "todo",
-  "title": "The Same Island Trapped Them Twice",
-  "credit": "Video: U.S. Coast Guard, 2020",
+  "status": "made Dec 31, 2026 and sent to Graham, not posted yet. Do not make again.",
+  "title": "3 men wrote SOS here. Then it happened AGAIN",
+  "credit": "Video: U.S. Coast Guard (2020 rescue)",
   "clip_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Coast_Guard%2C_partners_rescue_three_stranded_mariners_from_island_in_Federated_States_of_Micronesia.webm",
   "source_page": "https://commons.wikimedia.org/wiki/File:Coast_Guard%2C_partners_rescue_three_stranded_mariners_from_island_in_Federated_States_of_Micronesia.webm",
   "facts": "Footage is the AUGUST 2020 Pikelot rescue (SOS). In April 2024 three other men were rescued there after writing HELP; one rescuer was their third/fourth cousin. Never present the 2020 footage as 2024.",
   "fact_sources": [
    "https://www.cbsnews.com/amp/news/help-sign-tiny-pacific-island-coast-guard-rescues-stranded-mariners",
-   "https://www.wsbtv.com/news/trending/help-written-palm-fronds-leads-atoll-rescue/OHJIF7552NE2DMEAKUT7RH2IOM/"
+   "https://www.wsbtv.com/news/trending/help-written-palm-fronds-leads-atoll-rescue/OHJIF7552NE2DMEAKUT7RH2IOM/",
+   "https://www.accuweather.com/en/weather-news/pacific-castaways-help-sign-sparks-us-rescue-mission-and-an-unexpected-family-reunion/1640277"
   ],
   "music": "cinematic",
   "lines": [
@@ -396,14 +537,15 @@
      "3 MEN WROTE *SOS*",
      "ON A *DESERTED ISLAND*"
     ],
-    "gap": 0.2
+    "gap": 0.15
    },
    {
-    "say": "It worked.",
+    "say": "A plane saw it, and they were saved.",
     "caps": [
-     "IT *WORKED*"
+     "A PLANE *SAW IT*",
+     "AND THEY WERE *SAVED*"
     ],
-    "gap": 0.4
+    "gap": 0.35
    },
    {
     "say": "Four years later, three more men got stranded on the same island.",
@@ -420,28 +562,161 @@
     "caps": [
      "THEY WROTE *HELP*"
     ],
-    "gap": 0.3
+    "gap": 0.35
    },
    {
-    "say": "And when the rescue boat landed, one rescuer was related to them.",
+    "say": "But one of the rescuers already had a connection to them.",
     "caps": [
-     "WHEN THE RESCUE",
-     "BOAT LANDED",
-     "ONE RESCUER WAS",
-     "*RELATED* TO THEM"
+     "BUT ONE OF",
+     "THE RESCUERS HAD",
+     "A *CONNECTION*",
+     "TO THEM"
     ],
-    "gap": 0.3
+    "gap": 0.4
    },
    {
-    "say": "Guess how.",
+    "say": "Guess what it was.",
     "caps": [
-     "*GUESS HOW*"
+     "GUESS *WHAT* IT WAS"
     ],
-    "gap": 0.12
+    "gap": 0.15
    }
   ],
-  "shots": [],
-  "pinned_comment": "They were his cousins. (Footage is from the first rescue, in 2020.)"
+  "shots": [
+   {
+    "line": 0,
+    "src": [
+     29.7,
+     31.2
+    ],
+    "cx": 0.175,
+    "cy": 0.5,
+    "zoom": [
+     1,
+     1.03
+    ],
+    "share": 1.3,
+    "caption": "high"
+   },
+   {
+    "line": 0,
+    "src": 9.6,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": [
+     1.1,
+     1.35
+    ],
+    "share": 1
+   },
+   {
+    "line": 1,
+    "src": 41.3,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": [
+     1,
+     1.1
+    ],
+    "share": 1
+   },
+   {
+    "line": 1,
+    "src": 44.3,
+    "cx": 0.47,
+    "cy": 0.5,
+    "zoom": [
+     1,
+     1.12
+    ],
+    "share": 1
+   },
+   {
+    "line": 2,
+    "src": 10.4,
+    "cx": 0.42,
+    "cy": 0.45,
+    "zoom": [
+     1.5,
+     1.8
+    ],
+    "share": 1
+   },
+   {
+    "line": 2,
+    "src": 14.4,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": [
+     1,
+     1.15
+    ],
+    "share": 1
+   },
+   {
+    "line": 2,
+    "src": 49.6,
+    "cx": 0.6,
+    "cy": 0.5,
+    "zoom": [
+     1,
+     1.15
+    ],
+    "share": 1.1
+   },
+   {
+    "line": 3,
+    "src": 33.0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "share": 1
+   },
+   {
+    "line": 4,
+    "src": 46.0,
+    "cx": 0.47,
+    "cy": 0.5,
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "share": 1
+   },
+   {
+    "line": 4,
+    "src": 51.2,
+    "cx": 0.35,
+    "cy": 0.5,
+    "zoom": [
+     1.2,
+     1.05
+    ],
+    "share": 1
+   },
+   {
+    "line": 5,
+    "src": [
+     30.6,
+     31.3
+    ],
+    "cx": 0.175,
+    "cy": 0.5,
+    "zoom": [
+     1,
+     1
+    ],
+    "share": 1,
+    "caption": "high"
+   }
+  ],
+  "pinned_comment": "They were his cousins! One was a third cousin, the other two were fourth cousins. (Footage is from the first rescue, in 2020.)",
+  "hit": {
+   "line": 4
+  }
  },
  {
   "slug": "roof-burglar",
