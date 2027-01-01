@@ -189,5 +189,148 @@
    "vW8beDw-gbY": 73.55
   },
   "etsy_public_sales": null
+ },
+ {
+  "date": "2027-01-01",
+  "time": "16:45 ET",
+  "subscribers": {
+   "@physicsclipsforall": 0,
+   "@chessclipsforall": 1,
+   "@coastguardsaves": 8
+  },
+  "videos": [
+   {
+    "id": "5JWlBK2xk5I",
+    "views": 1128,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "N5Rosn9WMXo",
+    "views": 1115,
+    "likes": 8,
+    "comments": 1
+   },
+   {
+    "id": "_Th7KtNojYA",
+    "views": 1259,
+    "likes": 9,
+    "comments": 0
+   },
+   {
+    "id": "Uv_YLljZluw",
+    "views": 2091,
+    "likes": 26,
+    "comments": 2
+   },
+   {
+    "id": "Qk3nrDHpLUM",
+    "views": 1423,
+    "likes": 7,
+    "comments": 1
+   },
+   {
+    "id": "J7JPMruUH_w",
+    "views": 1265,
+    "likes": 6,
+    "comments": 0
+   },
+   {
+    "id": "HRQe-nACA1w",
+    "views": 1369,
+    "likes": 6,
+    "comments": 0
+   },
+   {
+    "id": "ge1MlrxE_3E",
+    "views": 2538,
+    "likes": 16,
+    "comments": 1
+   },
+   {
+    "id": "QhAPHXcdnWg",
+    "views": 110,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "Z4GjijIYNuQ",
+    "views": 597,
+    "likes": 3,
+    "comments": 2
+   },
+   {
+    "id": "ZNsv8plvUsM",
+    "views": 1041,
+    "likes": 7,
+    "comments": 0
+   },
+   {
+    "id": "vW8beDw-gbY",
+    "views": 1432,
+    "likes": 27,
+    "comments": 1
+   },
+   {
+    "id": "NyAtZ6GWIbA",
+    "views": 793,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "2n_MDHbkpoA",
+    "views": 1081,
+    "likes": 5,
+    "comments": 1
+   },
+   {
+    "id": "ulpnvuN_Jw0",
+    "views": 1017,
+    "likes": 7,
+    "comments": 0
+   },
+   {
+    "id": "S-Y4IzlfecQ",
+    "views": 754,
+    "likes": 4,
+    "comments": 2
+   },
+   {
+    "id": "4Y9nGjj12FI",
+    "views": 8,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "L7SqXv8tsmY",
+    "views": 1228,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "6A_sEXV5OgA",
+    "views": 167,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "nCp56fGhqxY",
+    "views": 157,
+    "likes": 3,
+    "comments": 0
+   }
+  ],
+  "avg_percent_viewed_partial": {
+   "ge1MlrxE_3E": 95.48,
+   "HRQe-nACA1w": 143.78,
+   "J7JPMruUH_w": 52.82,
+   "Qk3nrDHpLUM": 139.87,
+   "vW8beDw-gbY": 71.73,
+   "L7SqXv8tsmY": 77.22,
+   "6A_sEXV5OgA": 115.93,
+   "nCp56fGhqxY": 69.99,
+   "4Y9nGjj12FI": 101.85
+  },
+  "etsy_public_sales": null
  }
 ]
