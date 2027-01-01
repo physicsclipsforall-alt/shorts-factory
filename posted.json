@@ -111,7 +111,7 @@
   "title": "One move from checkmate, he gave away his queen 😳",
   "video_id": "ZNsv8plvUsM",
   "date": "2026-12-31",
-  "privacy": "private",
+  "privacy": "public",
   "sources": [
    "Made-up story. python-chess: 3r2k1/p4p1p/1p3PpQ/3q4/8/8/PP3PPP/R5K1 b, 1...Qd1+ 2.Rxd1 (only legal move) Rxd1#"
   ]
@@ -139,6 +139,42 @@
    "https://caselaw.findlaw.com/court/us-5th-circuit/116091006.html",
    "https://content.govdelivery.com/accounts/USDHSCG/bulletins/1b34f0b",
    "https://professionalmariner.com/tugs-sink-drillship-grounds-as-hurricane-harvey-slams-texas/"
+  ]
+ },
+ {
+  "channel": "@physicsclipsforall",
+  "story": "duck-loop (remake of loop-height: start level with the top of a loop; do not post loop-height)",
+  "title": "Can a rubber duck survive this loop?",
+  "video_id": "2n_MDHbkpoA",
+  "date": "2027-01-01",
+  "privacy": "public",
+  "sources": [
+   "Derived and simulated: leaves the track at cos(phi) = -2/3; needs h = 2.5R (duck_loop.py asserts)"
+  ]
+ },
+ {
+  "channel": "@coastguardsaves",
+  "story": "jet-in-the-ocean (Transair Flight 810; uses Wikimedia/Drive clip Transair_Flight_810_USCG_rescue)",
+  "title": "Their jet hit the ocean. One engine still worked",
+  "video_id": "N5Rosn9WMXo",
+  "date": "2027-01-01",
+  "privacy": "public",
+  "sources": [
+   "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/103407/pdf",
+   "https://www.military.com/daily-news/2021/07/02/coast-guard-honolulu-fire-department-rescue-pilots-after-cargo-plane-crashes-off-hawaii.html",
+   "https://www.staradvertiser.com/2023/06/16/breaking-news/pilots-confusion-caused-2021-cargo-plane-crash-off-hawaii-ntsb-says/"
+  ]
+ },
+ {
+  "channel": "@chessclipsforall",
+  "story": "king-walk (Edward Lasker v George Thomas, London 1912; same game as king-hunt in chess_stories.json, do not post king-hunt)",
+  "title": "The worst walk a king ever took in chess",
+  "video_id": "Z4GjijIYNuQ",
+  "date": "2027-01-01",
+  "privacy": "public",
+  "sources": [
+   "https://www.chesshistory.com/winter/extra/laskerthomas.html",
+   "https://en.wikipedia.org/wiki/King_hunt"
   ]
  }
 ]
