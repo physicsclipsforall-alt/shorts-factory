@@ -115,5 +115,30 @@
   "sources": [
    "Made-up story. python-chess: 3r2k1/p4p1p/1p3PpQ/3q4/8/8/PP3PPP/R5K1 b, 1...Qd1+ 2.Rxd1 (only legal move) Rxd1#"
   ]
+ },
+ {
+  "channel": "@physicsclipsforall",
+  "story": "balloon-van (helium balloon in an accelerating van)",
+  "title": "Floor it. Where does the balloon go?",
+  "video_id": "ulpnvuN_Jw0",
+  "date": "2026-12-31",
+  "privacy": "private",
+  "sources": [
+   "https://www.scientificamerican.com/article/buoyant-balloon-float-forward-with-fluid-physics/",
+   "https://www.physics.purdue.edu/demos/display_page.php?item=1E-02"
+  ]
+ },
+ {
+  "channel": "@coastguardsaves",
+  "story": "ghost-ship-tug (uses Wikimedia/Drive clip hurricane-sinking-ship: Signet Enterprise, Hurricane Harvey)",
+  "title": "A ghost ship sank this tugboat 😳",
+  "video_id": "_Th7KtNojYA",
+  "date": "2026-12-31",
+  "privacy": "private",
+  "sources": [
+   "https://caselaw.findlaw.com/court/us-5th-circuit/116091006.html",
+   "https://content.govdelivery.com/accounts/USDHSCG/bulletins/1b34f0b",
+   "https://professionalmariner.com/tugs-sink-drillship-grounds-as-hurricane-harvey-slams-texas/"
+  ]
  }
 ]
