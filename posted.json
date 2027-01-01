@@ -227,12 +227,14 @@
   "channel": "@chessclipsforall",
   "story": "champion-blunder (Deep Fritz v Kramnik, Bonn 2006, 34...Qe3 35.Qh7#)",
   "title": "A world champion missed checkmate in ONE move",
-  "video_id": null,
+  "video_id": "QhAPHXcdnWg",
   "date_made": "2027-01-01",
-  "privacy": "UPLOAD PENDING. Graham asked on Jan 1, 2027 for this one video to be public. Zapier throttled the upload twice. File on videos branch: chess-champion-blunder.mp4. Check the channel first so it is not posted twice.",
+  "privacy": "public",
   "sources": [
    "https://en.chessbase.com/post/man-vs-machine-shocker-kramnik-allows-mate-in-one",
    "https://en.chessbase.com/post/how-could-kramnik-overlook-the-mate-"
-  ]
+  ],
+  "date": "2027-01-01",
+  "note": "Uploaded by Graham himself"
  }
 ]
