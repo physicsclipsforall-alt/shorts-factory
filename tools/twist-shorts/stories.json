@@ -1804,5 +1804,245 @@
   "pinned_comment": "They mixed up the engines. Investigators found the good one was left near idle while they relied on the damaged one. Both pilots survived.",
   "note": "clip.webm = Wikimedia clip cropped 1256x716 with contrast raised",
   "status": "posted 2027-01-01"
+ },
+ {
+  "slug": "beacon-sailor",
+  "title": "140 miles out. So how did the plane find them?",
+  "credit": "Video: U.S. Coast Guard",
+  "speed": 1.15,
+  "music": "heist",
+  "music_level": 0.085,
+  "clip_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/USCG_Short%3B_Rescue_of_4_Canadians_from_capsized_catamaran..webm",
+  "source_page": "https://commons.wikimedia.org/wiki/File:USCG_Short;_Rescue_of_4_Canadians_from_capsized_catamaran..webm",
+  "lines": [
+   {
+    "say": "This sailor is a hundred and forty miles from land.",
+    "caps": [
+     "THIS *SAILOR*",
+     "IS *140 MILES*",
+     "FROM LAND"
+    ],
+    "gap": 0.12
+   },
+   {
+    "say": "The yacht is upside down.",
+    "caps": [
+     "THE YACHT IS",
+     "*UPSIDE DOWN*"
+    ],
+    "gap": 0.12
+   },
+   {
+    "say": "Two hatches broke, and the ocean came rushing in.",
+    "caps": [
+     "TWO HATCHES",
+     "*BROKE*",
+     "AND THE *OCEAN*",
+     "CAME RUSHING IN"
+    ],
+    "gap": 0.15
+   },
+   {
+    "say": "Four people escaped in a life raft.",
+    "caps": [
+     "*FOUR PEOPLE*",
+     "ESCAPED IN A",
+     "*LIFE RAFT*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "Then a rescue plane flew right to them.",
+    "caps": [
+     "THEN A",
+     "*RESCUE PLANE*",
+     "FLEW RIGHT",
+     "*TO THEM*"
+    ],
+    "gap": 0.3
+   },
+   {
+    "say": "So how did it know where to look?",
+    "caps": [
+     "SO *HOW* DID IT",
+     "KNOW *WHERE TO LOOK?*"
+    ],
+    "gap": 0.25
+   }
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "src": 32.6,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": [
+     1.35,
+     1.45
+    ],
+    "share": 1
+   },
+   {
+    "line": 0,
+    "src": 29.3,
+    "cx": 0.42,
+    "cy": 0.5,
+    "zoom": [
+     1.55,
+     1.7
+    ],
+    "share": 1
+   },
+   {
+    "line": 0,
+    "src": 34.0,
+    "cx": 0.5,
+    "cy": 0.52,
+    "zoom": [
+     1.7,
+     1.85
+    ],
+    "share": 0.8
+   },
+   {
+    "line": 1,
+    "src": 0.4,
+    "cx": 0.62,
+    "cy": 0.5,
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "share": 1
+   },
+   {
+    "line": 1,
+    "src": 4.2,
+    "cx": 0.35,
+    "cy": 0.48,
+    "zoom": [
+     1.6,
+     1.75
+    ],
+    "share": 0.8
+   },
+   {
+    "line": 2,
+    "src": 9.0,
+    "cx": 0.35,
+    "cy": 0.48,
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "share": 1
+   },
+   {
+    "line": 2,
+    "src": 2.3,
+    "cx": 0.68,
+    "cy": 0.53,
+    "zoom": [
+     1.6,
+     1.8
+    ],
+    "share": 0.9
+   },
+   {
+    "line": 2,
+    "src": 13.4,
+    "cx": 0.35,
+    "cy": 0.5,
+    "zoom": [
+     1.4,
+     1.6
+    ],
+    "share": 1
+   },
+   {
+    "line": 3,
+    "src": 16.2,
+    "cx": 0.35,
+    "cy": 0.52,
+    "zoom": [
+     1.5,
+     1.7
+    ],
+    "share": 1
+   },
+   {
+    "line": 3,
+    "src": 23.0,
+    "cx": 0.35,
+    "cy": 0.5,
+    "zoom": [
+     1.35,
+     1.5
+    ],
+    "share": 1
+   },
+   {
+    "line": 4,
+    "src": 18.4,
+    "cx": 0.3,
+    "cy": 0.5,
+    "zoom": [
+     1.5,
+     1.6
+    ],
+    "share": 1
+   },
+   {
+    "line": 4,
+    "src": 20.4,
+    "cx": 0.35,
+    "cy": 0.52,
+    "zoom": [
+     1.6,
+     1.75
+    ],
+    "share": 1
+   },
+   {
+    "line": 5,
+    "src": 27.4,
+    "cx": 0.35,
+    "cy": 0.52,
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "share": 1
+   },
+   {
+    "line": 5,
+    "src": 31.6,
+    "cx": 0.4,
+    "cy": 0.52,
+    "zoom": [
+     1.4,
+     1.5
+    ],
+    "share": 1
+   }
+  ],
+  "hit": {
+   "line": 4
+  },
+  "facts": [
+   "60-foot catamaran Moon Dragon, Oct 21, 2023, about 140 miles southeast of Wilmington, NC (headline says 150).",
+   "Alert came from its EPIRB at 12:18 pm. An HC-130 found the overturned boat and a covered life raft; the people used a radio to reach the plane.",
+   "Port and starboard hatches broke, flooding it. All four hoisted by an MH-60, no injuries."
+  ],
+  "sources": [
+   "https://www.news.uscg.mil/Press-Releases/Article/3564899/video-available-coast-guard-rescues-4-canadians-from-capsized-catamaran-150-mil/",
+   "https://www.cbsnews.com/news/north-carolina-us-coast-guard-rescues-4-canadians-capsized-catamaran",
+   "https://abc7.com/post/nc-us-coast-yacht-moon-dragon-rescue-canadian-sailors/13954381/"
+  ],
+  "pinned_comment": "Guess first! Answer tonight.",
+  "answer": "An emergency beacon (EPIRB) sent a distress signal with their position. All four were okay.",
+  "note": "clip.webm = Wikimedia clip, full vertical frame, light color and sharpening",
+  "cap_y": 310,
+  "status": "posted 2027-01-01"
  }
 ]

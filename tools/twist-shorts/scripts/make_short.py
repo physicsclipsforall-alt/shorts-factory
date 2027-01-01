@@ -131,7 +131,7 @@ class Film:
         x=min(max(q.get('cx',.5)*z.w-cw/2,x0),x1-cw); y=min(max(q.get('cy',.5)*z.h-ch/2,0),z.h-ch)
         im=im.resize((W,H),Image.LANCZOS,box=(x,y,x+cw,y+ch)).filter(ImageFilter.UnsharpMask(3,60,3)); d=ImageDraw.Draw(im); d.text((48,150),z.s['credit'],font=z.cr,fill='white',stroke_width=3,stroke_fill='black')
         c0,_,ci=z.C[max(j for j,c in enumerate(z.C) if c[0]<=t+1e-6)]; n=round((t-c0)*F); sc=[.62,.95,1.14,1.08,1.03][n] if 0<=n<5 else 1+.02*min(1,t-c0)
-        o=ci.resize((int(ci.width*sc),int(ci.height*sc)),Image.BICUBIC); im.paste(o,((W-o.width)//2,(470 if q.get('caption')=='high' else 1330)-o.height//2),o)
+        o=ci.resize((int(ci.width*sc),int(ci.height*sc)),Image.BICUBIC); im.paste(o,((W-o.width)//2,(470 if q.get('caption')=='high' else z.s.get('cap_y',1330))-o.height//2),o)
         v=t-z.hit if z.hit is not None else -1
         if 0<=v<.5:
             r=np.random.default_rng(i); dx,dy=r.uniform(-1,1,2)*24*(1-v/.5); im=im.transform((W,H),Image.AFFINE,(.95,0,27+dx,0,.95,48+dy),Image.BILINEAR)

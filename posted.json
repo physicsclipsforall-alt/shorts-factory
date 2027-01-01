@@ -197,5 +197,30 @@
   "video_id": null,
   "date_made": "2027-01-01",
   "privacy": "NOT UPLOADED. Waiting for Graham to say go. Do not post or remake in a daily run."
+ },
+ {
+  "channel": "@physicsclipsforall",
+  "story": "bike-lean (front wheel turns into the lean; viewer request)",
+  "title": "Lean a bike left. Which way does the wheel turn?",
+  "video_id": "NyAtZ6GWIbA",
+  "date": "2027-01-01",
+  "privacy": "public",
+  "sources": [
+   "https://www.scientificamerican.com/article/self-stable-bike/",
+   "https://arxiv.org/pdf/1009.5574"
+  ]
+ },
+ {
+  "channel": "@coastguardsaves",
+  "story": "beacon-sailor (Moon Dragon; Drive/Wikimedia clip USCG_Short;_Rescue_of_4_Canadians, lead beacon-140-miles)",
+  "title": "140 miles out to sea. How did they find this sailor?",
+  "video_id": "5JWlBK2xk5I",
+  "date": "2027-01-01",
+  "privacy": "public",
+  "sources": [
+   "https://www.news.uscg.mil/Press-Releases/Article/3564899/video-available-coast-guard-rescues-4-canadians-from-capsized-catamaran-150-mil/",
+   "https://www.cbsnews.com/news/north-carolina-us-coast-guard-rescues-4-canadians-capsized-catamaran",
+   "https://abc7.com/post/nc-us-coast-yacht-moon-dragon-rescue-canadian-sailors/13954381/"
+  ]
  }
 ]
